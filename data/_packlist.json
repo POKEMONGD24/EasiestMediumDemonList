@@ -130,7 +130,7 @@
         "colour": "#016274"
     },
         {
-        "name": "Trash Pack",
+        "name": "Awful Pack",
         "levels": [
             "mission CSI",
             "BEYOND CREATION",
@@ -144,7 +144,7 @@
         "colour": "#704001"
     },
         {
-        "name": "Trash+ Pack",
+        "name": "Awful+ Pack",
         "levels": [
             "Higgs",
             "Frozen Palace",
@@ -157,7 +157,7 @@
         "colour": "#704001"
     },
         {
-        "name": "Trash- Pack",
+        "name": "Awful- Pack",
         "levels": [
             "StarQuake",
             "GET UP",
