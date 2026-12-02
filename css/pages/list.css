@@ -281,7 +281,7 @@ main.page-list {
     outline: none;
     padding: 5px 0;
     color: var(--color-on-background);
-    font-size: 15px;
+    font-size: 21px;
     font-family: Lexend Deca;
 }
 
@@ -291,6 +291,6 @@ main.page-list {
 }
 
 .page-list .list-search input::placeholder {
-    color: #999;
+    color: #fff;
     opacity: 1;
 }
