@@ -282,7 +282,7 @@ main.page-list {
     padding: 5px 0;
     color: var(--color-on-background);
     font-size: 15px;
-    font-family: inherit;
+    font-family: Lexend Deca;
 }
 
 .page-list .list-search input:focus {
