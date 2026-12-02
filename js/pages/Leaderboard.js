@@ -1,5 +1,6 @@
 import { fetchLeaderboard } from "../content.js";
 import { localize, getFontColour } from "../util.js";
+import { store } from "../main.js";
  
 import Spinner from "../components/Spinner.js";
 
@@ -8,6 +9,7 @@ export default {
         Spinner,
     },
     data: () => ({
+        store,
         leaderboard: [],
         loading: true,
         selected: 0,
@@ -27,10 +29,11 @@ export default {
                 </div>
                 <div class="board-container">
 <div class="list-search">
-    <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true">
-        <circle cx="10.8" cy="10.8" r="6.8"></circle>
-        <path d="m16 16 5 5"></path>
-    </svg>
+<img
+    class="search-icon"
+    :src="store.dark ? '/assets/search-dark.svg' : '/assets/search.svg'"
+    alt=""
+/>
     <input
         type="search"
         v-model="playerSearch"
