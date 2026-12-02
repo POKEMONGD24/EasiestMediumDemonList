@@ -253,7 +253,7 @@ main.page-list {
     position: relative;
     margin-bottom: 1.25rem;
     padding-bottom: 8px;
-    border-bottom: 2px solid #fff;
+    border-bottom: 2px solid var(--color-on-background);
     display: flex;
     align-items: center;
     gap: 12px;
@@ -285,6 +285,6 @@ main.page-list {
 }
 
 .page-list .list-search input::placeholder {
-    color: #fff;
-    opacity: 1;
+    color: var(--color-on-background-hover);
+    opacity: 0.7;
 }
