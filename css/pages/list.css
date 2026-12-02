@@ -260,15 +260,10 @@ main.page-list {
     gap: 12px;
 }
 
-.page-list .list-search .search-icon {
+.page-leaderboard .list-search .search-icon {
     width: 21px;
     height: 21px;
     flex-shrink: 0;
-    fill: none;
-    stroke: #fff;
-    stroke-width: 1.8;
-    stroke-linecap: round;
-    stroke-linejoin: round;
 }
 
 .page-list .list-search input {
