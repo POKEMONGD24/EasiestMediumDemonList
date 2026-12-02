@@ -249,25 +249,23 @@ main.page-list {
 }
 
 
-/* Theme-aware search bars */
-.page-list .list-search,
-.page-leaderboard .list-search {
+.page-list .list-search {
     position: relative;
     margin-bottom: 1.25rem;
     padding-bottom: 8px;
-    border-bottom: 2px solid var(--color-on-background);
+    border-bottom: 2px solid #fff;
     display: flex;
     align-items: center;
     gap: 12px;
 }
 
-.page-list .list-search .search-icon, {
+.page-list .list-search .search-icon {
     width: 21px;
     height: 21px;
     flex-shrink: 0;
 }
 
-.page-list .list-search input, {
+.page-list .list-search input {
     flex: 1;
     min-width: 0;
     background: transparent;
@@ -278,15 +276,15 @@ main.page-list {
     padding: 5px 0;
     color: var(--color-on-background);
     font-size: 18px;
-    font-family: inherit;
+    font-family: Lexend Deca;
 }
 
-.page-list .list-search input:focus, {
+.page-list .list-search input:focus {
     border: none;
     box-shadow: none;
 }
 
-.page-list .list-search input::placeholder, {
-    color: var(--color-on-background-hover);
-    opacity: 0.7;
+.page-list .list-search input::placeholder {
+    color: #fff;
+    opacity: 1;
 }
