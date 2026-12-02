@@ -26,12 +26,18 @@ export default {
                     </p>
                 </div>
                 <div class="board-container">
-<input
-  type="text"
-  v-model="playerSearch"
-  placeholder="Search users..."
-  style="margin-bottom: 10px;"
-/>
+<div class="list-search">
+    <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true">
+        <circle cx="10.8" cy="10.8" r="6.8"></circle>
+        <path d="m16 16 5 5"></path>
+    </svg>
+    <input
+        type="search"
+        v-model="playerSearch"
+        placeholder="Search users"
+        aria-label="Search users"
+    />
+</div>
                     <table class="board">
                            <tr v-for="(ientry, i) in filteredLeaderboard" :key="ientry.id">
                             <td class="rank">
