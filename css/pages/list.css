@@ -247,3 +247,49 @@ main.page-list {
     color: var(--color-on-background-hover);
     opacity: 0.7;
 }
+
+
+/* Reference-style search bar */
+.page-list .list-search {
+    position: relative;
+    margin-bottom: 1.25rem;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #aaa;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.page-list .list-search .search-icon {
+    width: 21px;
+    height: 21px;
+    flex-shrink: 0;
+    fill: none;
+    stroke: #aaa;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.page-list .list-search input {
+    flex: 1;
+    min-width: 0;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    outline: none;
+    padding: 5px 0;
+    color: var(--color-on-background);
+    font-size: 15px;
+}
+
+.page-list .list-search input:focus {
+    border: none;
+    box-shadow: none;
+}
+
+.page-list .list-search input::placeholder {
+    color: #999;
+    opacity: 1;
+}
