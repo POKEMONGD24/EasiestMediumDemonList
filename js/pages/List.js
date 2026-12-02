@@ -28,19 +28,28 @@ export default {
     placeholder="Search levels..."
     style="margin-bottom: 10px;"
 />
-                <table class="list" v-if="list">
-                   <tr v-for="([level, err], i) in filteredList">
-                        <td class="rank">
-                            <p v-if="i + 1 <= 150" class="type-label-lg">#{{ i + 1 }}</p>
-                            <p v-else class="type-label-lg">Legacy</p>
-                        </td>
-                        <td class="level" :class="{ 'active': selected == i, 'error': !level }">
-                            <button @click="selectLevel(i)">
-                                <span class="type-label-lg">{{ level?.name || \`Error (\${err}.json)\` }}</span>
-                            </button>
-                        </td>
-                    </tr>
-                </table>
+<table class="list" v-if="list">
+    <tr v-for="item in filteredList" :key="item.index">
+        <td class="rank">
+            <p v-if="item.index + 1 <= 150" class="type-label-lg">
+                #{{ item.index + 1 }}
+            </p>
+            <p v-else class="type-label-lg">Legacy</p>
+        </td>
+
+        <td class="level"
+            :class="{
+                'active': selected === item.index,
+                'error': !item.level
+            }">
+            <button @click="selectLevel(item.index)">
+                <span class="type-label-lg">
+                    {{ item.level?.name || `Error (${item.err}.json)` }}
+                </span>
+            </button>
+        </td>
+    </tr>
+</table>
             </div>
             <div class="level-container">
                 <div class="level" v-if="level">
