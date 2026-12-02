@@ -26,7 +26,6 @@ export default {
     type="text"
     v-model="search"
     placeholder="Search levels..."
-    oninput="handleLevelSearch()"
     style="margin-bottom: 10px;"
 />
                 <table class="list" v-if="list">
