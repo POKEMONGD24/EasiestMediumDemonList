@@ -1,8 +1,9 @@
+
 import { store } from '../main.js';
 import { embed } from '../util.js';
 import { score } from '../score.js';
-import { fetchEditors, fetchListSummary, fetchLevelDetails, } from '../content.js';
- 
+import { fetchEditors, fetchListSummary, fetchLevelDetails } from '../content.js';
+
 import Spinner from '../components/Spinner.js';
 import LevelAuthors from '../components/List/LevelAuthors.js';
 
@@ -22,30 +23,49 @@ export default {
         </main>
         <main v-else class="page-list">
             <div class="list-container">
-<input
-    type="text"
-    v-model="search"
-    placeholder="Search levels..."
-    style="margin-bottom: 10px;"
-/>
+                <div class="list-search">
+                    <input
+                        type="search"
+                        v-model="search"
+                        placeholder="Search levels by name or ID..."
+                        aria-label="Search levels"
+                    />
+                </div>
+
                 <table class="list" v-if="list">
-                   <tr v-for="([level, err], i) in filteredList">
+                    <tr v-for="item in filteredList" :key="item.index">
                         <td class="rank">
-                            <p v-if="i + 1 <= 150" class="type-label-lg">#{{ i + 1 }}</p>
+                            <p v-if="item.index + 1 <= 150" class="type-label-lg">
+                                #{{ item.index + 1 }}
+                            </p>
                             <p v-else class="type-label-lg">Legacy</p>
                         </td>
-                        <td class="level" :class="{ 'active': selected == i, 'error': !level }">
-                            <button @click="selectLevel(i)">
-                                <span class="type-label-lg">{{ level?.name || \`Error (\${err}.json)\` }}</span>
+                        <td
+                            class="level"
+                            :class="{
+                                'active': selected === item.index,
+                                'error': !item.level
+                            }"
+                        >
+                            <button @click="selectLevel(item.index)">
+                                <span class="type-label-lg">
+                                    {{ item.level?.name || \`Error (\${item.err}.json)\` }}
+                                </span>
                             </button>
                         </td>
                     </tr>
                 </table>
             </div>
+
             <div class="level-container">
                 <div class="level" v-if="level">
                     <h1>{{ level.name }}</h1>
-                    <LevelAuthors :author="level.author" :creators="level.creators" :verifier="level.verifier"></LevelAuthors>
+
+                    <LevelAuthors
+                        :author="level.author"
+                        :creators="level.creators"
+                        :verifier="level.verifier"
+                    ></LevelAuthors>
 
                     <div class="packs" v-if="level.packs && level.packs.length > 0">
                         <div
@@ -57,59 +77,82 @@ export default {
                         </div>
                     </div>
 
-                    <iframe class="video" :src="embed(level.verification)" frameborder="0"></iframe>
+                    <iframe
+                        class="video"
+                        :src="embed(level.verification)"
+                        frameborder="0"
+                    ></iframe>
+
                     <div class="stats-container">
-                    <ul class="stats">
-                        <li>
-                            <div class="type-title-sm">Points when completed</div>
-                            <p>{{ score(selected + 1, 100, level.percentToQualify) }}</p>
-                        </li>
-                        <li>
-                            <div class="type-title-sm">ID</div>
-                            <p>{{ level.id }}</p>
-                        </li>
-                        <li>
-                            <div class="type-title-sm">Password</div>
-                            <p>{{ level.password || 'Free Copy' }}</p>
-                        </li>
-</ul>
-    <ul class="stats extra-stats">
-        <li>
-            <div class="type-title-sm">Tier</div>
-            <p>{{ level.tier }}</p>
-        </li>
-        <li>
-            <div class="type-title-sm">Enjoyment</div>
-            <p>{{ level.enjoyment }}</p>
-        </li>
-        <li>
-            <div class="type-title-sm">Length</div>
-            <p>{{ level.length }}</p>
-        </li>
-    </ul>
-        <ul class="stats extra-stats" v-if="level.mdsTier">
-    <li>
-        <div class="type-title-sm">MDS Tier</div>
-        <p>{{ level.mdsTier }}</p>
-    </li>
-</ul>
-</div>
-<p></p>
-<p class="description"> {{level.desc || "No description yet."}}</p>
-                        
+                        <ul class="stats">
+                            <li>
+                                <div class="type-title-sm">Points when completed</div>
+                                <p>{{ score(selected + 1, 100, level.percentToQualify) }}</p>
+                            </li>
+                            <li>
+                                <div class="type-title-sm">ID</div>
+                                <p>{{ level.id }}</p>
+                            </li>
+                            <li>
+                                <div class="type-title-sm">Password</div>
+                                <p>{{ level.password || 'Free Copy' }}</p>
+                            </li>
+                        </ul>
+
+                        <ul class="stats extra-stats">
+                            <li>
+                                <div class="type-title-sm">Tier</div>
+                                <p>{{ level.tier }}</p>
+                            </li>
+                            <li>
+                                <div class="type-title-sm">Enjoyment</div>
+                                <p>{{ level.enjoyment }}</p>
+                            </li>
+                            <li>
+                                <div class="type-title-sm">Length</div>
+                                <p>{{ level.length }}</p>
+                            </li>
+                        </ul>
+
+                        <ul class="stats extra-stats" v-if="level.mdsTier">
+                            <li>
+                                <div class="type-title-sm">MDS Tier</div>
+                                <p>{{ level.mdsTier }}</p>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <p></p>
+                    <p class="description">
+                        {{ level.desc || "No description yet." }}
+                    </p>
+
                     <h2>Records</h2>
-                    <p v-if="selected + 1 <= 500"><strong>{{ level.percentToQualify }}%</strong> or better to qualify</p>
+                    <p v-if="selected + 1 <= 500">
+                        <strong>{{ level.percentToQualify }}%</strong> or better to qualify
+                    </p>
                     <p v-else>This level accepts new records.</p>
+
                     <table class="records">
                         <tr v-for="record in level.records" class="record">
                             <td class="percent">
                                 <p>{{ record.percent }}%</p>
                             </td>
                             <td class="user">
-                                <a :href="record.link" target="_blank" class="type-label-lg">{{ record.user }}</a>
+                                <a
+                                    :href="record.link"
+                                    target="_blank"
+                                    class="type-label-lg"
+                                >
+                                    {{ record.user }}
+                                </a>
                             </td>
                             <td class="mobile">
-                                <img v-if="record.mobile" :src="\`/assets/phone-landscape\${store.dark ? '-dark' : ''}.svg\`" alt="Mobile">
+                                <img
+                                    v-if="record.mobile"
+                                    :src="\`/assets/phone-landscape\${store.dark ? '-dark' : ''}.svg\`"
+                                    alt="Mobile"
+                                >
                             </td>
                             <td class="hz">
                                 <p>{{ record.hz }}Hz</p>
@@ -117,30 +160,54 @@ export default {
                         </tr>
                     </table>
                 </div>
-                <div v-else class="level" style="height: 100%; justify-content: center; align-items: center;">
+
+                <div
+                    v-else
+                    class="level"
+                    style="height: 100%; justify-content: center; align-items: center;"
+                >
                     <p>Someone broke a file, Ping a Staff Member</p>
                 </div>
             </div>
+
             <div class="meta-container">
                 <div class="meta">
                     <div class="errors" v-show="errors.length > 0">
                         <p class="error" v-for="error of errors">{{ error }}</p>
                     </div>
+
                     <div class="og">
-                        <p class="type-label-md">Original Layout by <a href="https://tsl.pages.dev/#/" target="_blank">The Shitty List</a></p>
+                        <p class="type-label-md">
+                            Original Layout by
+                            <a href="https://tsl.pages.dev/#/" target="_blank">
+                                The Shitty List
+                            </a>
+                        </p>
                     </div>
+
                     <template v-if="editors">
                         <h3>List Editors</h3>
                         <ol class="editors">
                             <li v-for="editor in editors">
-                                <img :src="\`/assets/\${roleIconMap[editor.role]}\${store.dark ? '-dark' : ''}.svg\`" :alt="editor.role">
-                                <a v-if="editor.link" class="type-label-lg link" target="_blank" :href="editor.link">{{ editor.name }}</a>
+                                <img
+                                    :src="\`/assets/\${roleIconMap[editor.role]}\${store.dark ? '-dark' : ''}.svg\`"
+                                    :alt="editor.role"
+                                >
+                                <a
+                                    v-if="editor.link"
+                                    class="type-label-lg link"
+                                    target="_blank"
+                                    :href="editor.link"
+                                >
+                                    {{ editor.name }}
+                                </a>
                                 <p v-else>{{ editor.name }}</p>
                             </li>
                         </ol>
                     </template>
+
                     <h3>Submission Requirements</h3>
-                     <p>
+                    <p>
                         Achieved the record listed on the site without using any hacks, secret ways, game breaking bugs or cheats.
                     </p>
                     <p>
@@ -156,6 +223,7 @@ export default {
             </div>
         </main>
     `,
+
     data: () => ({
         list: [],
         editors: [],
@@ -167,33 +235,41 @@ export default {
         roleIconMap,
         store,
     }),
-computed: {
-    filteredList() {
-    if (!this.search) return this.list;
 
-    return this.list.filter(([level]) => {
-        if (!level) return false;
-        return level.name.toLowerCase().includes(this.search.toLowerCase());
-    });
-},
-level() {
-    if (!this.filteredList || !this.filteredList[this.selected]) {
-        return null;
-    }
-    const level = this.filteredList[this.selected][0];
-    return level?.loaded ? level : null;
-}
-},
+    computed: {
+        filteredList() {
+            if (!this.list) return [];
+
+            const query = this.search.trim().toLowerCase();
+
+            return this.list
+                .map(([level, err], index) => ({ level, err, index }))
+                .filter(({ level, err }) => {
+                    if (!query) return true;
+
+                    return (
+                        level?.name?.toLowerCase().includes(query) ||
+                        String(level?.id ?? '').includes(query) ||
+                        String(err ?? '').toLowerCase().includes(query)
+                    );
+                });
+        },
+
+        level() {
+            const level = this.list?.[this.selected]?.[0] ?? null;
+            return level?.loaded ? level : null;
+        }
+    },
+
     async mounted() {
-        // Hide loading spinner
         this.list = await fetchListSummary();
 
-if (this.list && this.list.length > 0) {
-    await this.selectLevel(0);
-}
+        if (this.list && this.list.length > 0) {
+            await this.selectLevel(0);
+        }
+
         this.editors = await fetchEditors();
 
-        // Error handling
         if (!this.list) {
             this.errors = [
                 'Failed to load list. Retry in a few minutes or notify list staff.',
@@ -206,51 +282,68 @@ if (this.list && this.list.length > 0) {
                         return `Failed to load level. (${err}.json)`;
                     }),
             );
+
             if (!this.editors) {
                 this.errors.push('Failed to load list editors.');
             }
         }
-window.addEventListener('keydown', (e) => {
-    if (!this.filteredList || this.filteredList.length === 0) return;
 
-    if (e.key === 'ArrowDown') {
-        this.selectLevel(
-            Math.min(this.filteredList.length - 1, this.selected + 1)
-        );
-    } else if (e.key === 'ArrowUp') {
-        this.selectLevel(
-            Math.max(0, this.selected - 1)
-        );
-    }
-});
+        window.addEventListener('keydown', (e) => {
+            if (
+                ['INPUT', 'TEXTAREA'].includes(e.target.tagName) ||
+                !this.filteredList.length
+            ) return;
+
+            const position = this.filteredList.findIndex(
+                item => item.index === this.selected
+            );
+
+            if (e.key === 'ArrowDown') {
+                e.preventDefault();
+
+                const next = Math.min(
+                    this.filteredList.length - 1,
+                    position < 0 ? 0 : position + 1
+                );
+
+                this.selectLevel(this.filteredList[next].index);
+            } else if (e.key === 'ArrowUp') {
+                e.preventDefault();
+
+                const previous = Math.max(
+                    0,
+                    position < 0 ? 0 : position - 1
+                );
+
+                this.selectLevel(this.filteredList[previous].index);
+            }
+        });
+
         this.loading = false;
     },
-methods: {
-    embed,
-    score,
 
-    async selectLevel(index) {
-        this.selected = index;
+    methods: {
+        embed,
+        score,
 
-        const entry = this.filteredList[index];
-        if (!entry || !entry[0] || entry[0].loaded) return;
+        async selectLevel(index) {
+            this.selected = index;
 
-        const summary = entry[0];
-        this.loadingLevel = true;
+            const entry = this.list[index];
+            if (!entry || !entry[0] || entry[0].loaded) return;
 
-        try {
-            const details = await fetchLevelDetails(summary.path);
+            const summary = entry[0];
+            this.loadingLevel = true;
 
-            const listIndex = this.list.indexOf(entry);
-            if (listIndex !== -1) {
-                this.list.splice(listIndex, 1, [details, null]);
+            try {
+                const details = await fetchLevelDetails(summary.path);
+                this.list.splice(index, 1, [details, null]);
+            } catch (error) {
+                console.error("Failed to load selected level:", error);
+                this.errors.push(`Failed to load level: ${summary.name}`);
+            } finally {
+                this.loadingLevel = false;
             }
-        } catch (error) {
-            console.error("Failed to load selected level:", error);
-            this.errors.push(`Failed to load level: ${summary.name}`);
-        } finally {
-            this.loadingLevel = false;
-        }
+        },
     },
-},
 };
