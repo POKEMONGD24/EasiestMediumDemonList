@@ -254,7 +254,7 @@ main.page-list {
     position: relative;
     margin-bottom: 1.25rem;
     padding-bottom: 8px;
-    border-bottom: 2px solid #aaa;
+    border-bottom: 2px solid #fff;
     display: flex;
     align-items: center;
     gap: 12px;
@@ -265,7 +265,7 @@ main.page-list {
     height: 21px;
     flex-shrink: 0;
     fill: none;
-    stroke: #aaa;
+    stroke: #fff;
     stroke-width: 1.8;
     stroke-linecap: round;
     stroke-linejoin: round;
