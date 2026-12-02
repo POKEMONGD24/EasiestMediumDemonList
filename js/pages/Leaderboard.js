@@ -27,11 +27,10 @@ export default {
                 </div>
                 <div class="board-container">
 <div class="list-search">
-<img
-    class="search-icon"
-    :src="store.dark ? '/assets/search-dark.svg' : '/assets/search.svg'"
-    alt=""
-/>
+    <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true">
+        <circle cx="10.8" cy="10.8" r="6.8"></circle>
+        <path d="m16 16 5 5"></path>
+    </svg>
     <input
         type="search"
         v-model="playerSearch"
