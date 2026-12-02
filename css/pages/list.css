@@ -254,7 +254,7 @@ main.page-list {
     position: relative;
     margin-bottom: 1.25rem;
     padding-bottom: 8px;
-    border-bottom: 1px solid #aaa;
+    border-bottom: 2px solid #aaa;
     display: flex;
     align-items: center;
     gap: 12px;
@@ -282,6 +282,7 @@ main.page-list {
     padding: 5px 0;
     color: var(--color-on-background);
     font-size: 15px;
+    font-family: inherit;
 }
 
 .page-list .list-search input:focus {
