@@ -290,3 +290,11 @@ main.page-list {
     color: var(--color-on-background-hover);
     opacity: 0.7;
 }
+.page-list .list-search img.search-icon {
+    width: 21px;
+    height: 21px;
+    max-width: 21px;
+    max-height: 21px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
