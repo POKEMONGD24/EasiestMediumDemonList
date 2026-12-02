@@ -23,14 +23,20 @@ export default {
         </main>
         <main v-else class="page-list">
             <div class="list-container">
-                <div class="list-search">
-                    <input
-                        type="search"
-                        v-model="search"
-                        placeholder="Search levels by name or ID..."
-                        aria-label="Search levels"
-                    />
-                </div>
+
+<div class="list-search">
+    <svg class="search-icon" viewBox="0 0 24 24">
+        <circle cx="10.8" cy="10.8" r="6.8"></circle>
+        <path d="m16 16 5 5"></path>
+    </svg>
+    <input
+        type="search"
+        v-model="search"
+        placeholder="Search levels"
+        aria-label="Search levels"
+    />
+</div>
+
 
                 <table class="list" v-if="list">
                     <tr v-for="item in filteredList" :key="item.index">
