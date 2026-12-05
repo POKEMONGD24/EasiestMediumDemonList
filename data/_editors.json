@@ -16,16 +16,11 @@
     },
     {
         "role": "helper",
-        "name": "Liverlan",
-        "link": "https://youtube.com/@liverlan"
-    },
-    {
-        "role": "helper",
         "name": "tomm",
         "link": "https://youtube.com/@tommgmd"
     },
     {
-        "role": "admin",
+        "role": "helper",
         "name": "Identity",
         "link": "https://youtube.com/@Identity_GD"
     },
@@ -33,6 +28,11 @@
         "role": "helper",
         "name": "scape167",
         "link": "https://youtube.com/@scape167"
+    },
+    {
+        "role": "helper",
+        "name": "Liverlan",
+        "link": "https://youtube.com/@liverlan"
     },
     {
         "role": "dev",
