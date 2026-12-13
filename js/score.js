@@ -4,7 +4,7 @@ export function score(rank, percent, minPercent) {
     if (rank > 150 && rank <= 307) {
         return 5.0;
        }
-    if (rank > 307 && rank <= 426) {
+    if (rank > 307 && rank <= 430) {
         return 2.0;
        }
     if (percent < 100) {
