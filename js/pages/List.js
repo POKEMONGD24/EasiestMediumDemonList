@@ -336,8 +336,16 @@ export default {
     },
 
     methods: {
-        embed,
-        score,
+    embed,
+    score,
+
+    async copyID(id) {
+        try {
+            await navigator.clipboard.writeText(String(id));
+        } catch (error) {
+            console.error('Failed to copy ID:', error);
+        }
+    },
 
         async selectLevel(index) {
             this.selected = index;
