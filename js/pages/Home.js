@@ -120,62 +120,44 @@ async mounted() {
                     </p>
                 </section>
 
-                <section class="changelog-container">
+<section class="changelog-container">
+    <h2>
+        Changelog
+        <hr class="divider">
+    </h2>
 
-                    <h2>
-                        Changelog
-                        <hr class="divider">
-                    </h2>
+    <ol class="home-changelog">
+        <li v-for="entry in paginatedChangelog" :key="entry.id">
+            <p>
+                <span class="change-date">
+                    {{ formatDate(entry.date) }}
+                </span>
 
-                    <ol class="home-changelog">
-                        <li
-                            v-for="entry in paginatedChangelog"
-                            :key="entry.id"
-                        >
-                            <p>
-                                <span class="change-date">
-                                    {{ formatDate(entry.date) }}
-                                </span>
+                <strong>{{ entry.level }}</strong>
 
-                                <strong>{{ entry.level }}</strong>
+                {{ getDescription(entry) }}
+            </p>
+        </li>
+    </ol>
 
-                                {{ getDescription(entry) }}
-                            </p>
-                        </li>
-                    </ol>
+    <div class="pagination">
+        <button class="btn"
+            :disabled="currentPage === 1"
+            @click="goToPage(currentPage - 1)">
+            Previous
+        </button>
 
-                    <div class="pagination">
+        <span class="page-number">
+            {{ currentPage }} / {{ totalPages }}
+        </span>
 
-                        <button
-                            class="btn"
-                            :disabled="currentPage === 1"
-                            @click="goToPage(currentPage - 1)"
-                        >
-                            Previous
-                        </button>
-
-                        <span class="page-number">
-                            {{ currentPage }} / {{ totalPages }}
-                        </span>
-
-                        <button
-                            class="btn"
-                            :disabled="currentPage === totalPages"
-                            @click="goToPage(currentPage + 1)"
-                        >
-                            Next
-                        </button>
-
-                    </div>
-
-                    <router-link
-                        to="/changelog"
-                        class="home-more"
-                    >
-                        View full changelog →
-                    </router-link>
-
-                </section>
+        <button class="btn"
+            :disabled="currentPage === totalPages"
+            @click="goToPage(currentPage + 1)">
+            Next
+        </button>
+    </div>
+</section>
 
             </div>
 
