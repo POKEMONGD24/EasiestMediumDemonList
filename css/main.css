@@ -37,9 +37,13 @@ header.dark {
 }
 
 html,
-body,
+body {
+    min-height: 100%;
+}
+
 .root {
-    height: 100%;
+    min-height: 100vh;
+    height: auto;
 }
 
 .root {
