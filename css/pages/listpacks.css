@@ -6,8 +6,6 @@
     overflow-x: auto;
     overflow-y: hidden;
     box-sizing: border-box;
-    scrollbar-width: thin;
-    scrollbar-color: rgba(160, 160, 160, 0.6) transparent;
 }
 .packs-nav > div {
   height: 56px;
@@ -250,68 +248,4 @@ main.pack-list > .meta-container {
   color: white;
   background-color: #5d5d5d;
   padding: 7px;
-}
-
-/* =========================
-   Thin grey scrollbars (Chrome)
-   ========================= */
-
-.pack-list .list-container::-webkit-scrollbar,
-.pack-list .level-container::-webkit-scrollbar,
-.pack-list .meta-container::-webkit-scrollbar,
-.packs-nav::-webkit-scrollbar {
-  width: 6px;
-  height: 6px;
-}
-
-.pack-list .list-container::-webkit-scrollbar-track,
-.pack-list .level-container::-webkit-scrollbar-track,
-.pack-list .meta-container::-webkit-scrollbar-track,
-.packs-nav::-webkit-scrollbar-track {
-  background: transparent;
-}
-
-.pack-list .list-container::-webkit-scrollbar-thumb,
-.pack-list .level-container::-webkit-scrollbar-thumb,
-.pack-list .meta-container::-webkit-scrollbar-thumb,
-.packs-nav::-webkit-scrollbar-thumb {
-  background: rgba(160, 160, 160, 0.6);
-  border-radius: 999px;
-}
-
-.pack-list .list-container::-webkit-scrollbar-thumb:hover,
-.pack-list .level-container::-webkit-scrollbar-thumb:hover,
-.pack-list .meta-container::-webkit-scrollbar-thumb:hover,
-.packs-nav::-webkit-scrollbar-thumb:hover {
-  background: rgba(160, 160, 160, 0.8);
-}
-
-/* remove the little arrow buttons */
-.pack-list .list-container::-webkit-scrollbar-button,
-.pack-list .level-container::-webkit-scrollbar-button,
-.pack-list .meta-container::-webkit-scrollbar-button,
-.packs-nav::-webkit-scrollbar-button {
-  display: none;
-  width: 0;
-  height: 0;
-}
-.packs-nav::-webkit-scrollbar {
-    height: 6px;
-}
-
-.packs-nav::-webkit-scrollbar-track {
-    background: transparent;
-}
-
-.packs-nav::-webkit-scrollbar-thumb {
-    background: rgba(160, 160, 160, 0.6);
-    border-radius: 999px;
-}
-
-.packs-nav::-webkit-scrollbar-thumb:hover {
-    background: rgba(160, 160, 160, 0.8);
-}
-
-.packs-nav::-webkit-scrollbar-button {
-    display: none;
 }
