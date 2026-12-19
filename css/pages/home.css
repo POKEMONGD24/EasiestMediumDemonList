@@ -200,6 +200,41 @@ main.page-home {
     border: 0;
     inset: 0;
 }
+
+/* Foldable weekly entries */
+
+.weekly-demon {
+    padding: 0;
+    overflow: hidden;
+}
+
+.weekly-demon summary {
+    padding: 1rem;
+    cursor: pointer;
+    list-style: none;
+    font-size: 1.1rem;
+    font-weight: 700;
+    text-align: center;
+}
+
+.weekly-demon summary::-webkit-details-marker {
+    display: none;
+}
+
+.fold-arrow {
+    display: inline-block;
+    margin-left: 0.4rem;
+    font-size: 0.75rem;
+    transition: transform 0.2s ease;
+}
+
+.weekly-demon:not([open]) .fold-arrow {
+    transform: rotate(-90deg);
+}
+
+.weekly-content {
+    padding: 0 1rem 1rem;
+}
 /* Staff */
 
 .home-staff {
