@@ -119,12 +119,8 @@ async mounted() {
     this.changelog = [...changelogEntries];
     this.loading = false;
 },
-
-methods: {
-    embed,
-
     methods: {
-        embed,
+    embed,
         formatDate(date) {
             if (!date) return '';
             return date.split('-').reverse().join('/');
