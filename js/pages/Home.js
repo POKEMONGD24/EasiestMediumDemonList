@@ -151,7 +151,21 @@ async mounted() {
 
     return entry.detail || 'List updated.';
 },
+togglePageJump(ellipsis) {
+    this.activeEllipsis =
+        this.activeEllipsis === ellipsis ? '' : ellipsis;
+    this.pageJump = '';
+},
 
+jumpToPage() {
+    const page = Number(this.pageJump);
+
+    if (Number.isInteger(page) && page >= 1 && page <= this.pageCount) {
+        this.goToPage(page);
+        this.activeEllipsis = '';
+        this.pageJump = '';
+    }
+},
         goToPage(page) {
             this.currentPage = Math.max(
                 1,
@@ -188,9 +202,32 @@ async mounted() {
         Changelog
         <hr class="divider">
     </h2>
+<label class="changelog-search-label" for="home-changelog-search">
+    Search level history
+</label>
 
-    <ol class="home-changelog">
-        <li v-for="entry in paginatedChangelog" :key="entry.id">
+<input
+    id="home-changelog-search"
+    class="changelog-search"
+    type="search"
+    v-model="search"
+    placeholder="Search levels by name..."
+    autocomplete="off"
+/>
+
+<p class="changelog-count">
+    {{ filteredChangelog.length }}
+    {{ filteredChangelog.length === 1 ? 'change' : 'changes' }}
+    <template v-if="search"> for “{{ search }}”</template>
+</p>
+<p v-if="filteredChangelog.length === 0" class="changelog-message">
+    {{ search
+        ? 'No changelogs found for this level.'
+        : 'No changes have been recorded yet.'
+    }}
+</p>
+   <ol v-else class="home-changelog">
+      <li v-for="entry in paginatedChangelog" :key="entry.id">
             <p>
                 <span class="change-date">
                     {{ formatDate(entry.date) }}
@@ -203,23 +240,61 @@ async mounted() {
         </li>
     </ol>
 
-    <div class="pagination">
-        <button class="btn"
-            :disabled="currentPage === 1"
-            @click="goToPage(currentPage - 1)">
-            Previous
-        </button>
+   <nav
+    v-if="pageCount > 1"
+    class="changelog-pagination"
+    aria-label="Changelog pages"
+>
+    <button
+        class="changelog-page-button"
+        :disabled="currentPage === 1"
+        @click="goToPage(currentPage - 1)"
+    >← Previous</button>
 
-        <span class="page-number">
-            {{ currentPage }} / {{ totalPages }}
+    <template v-for="item in paginationItems" :key="item">
+        <button
+            v-if="typeof item === 'number'"
+            class="changelog-page-button"
+            :class="{ 'is-active': currentPage === item }"
+            :aria-current="currentPage === item ? 'page' : null"
+            @click="goToPage(item)"
+        >{{ item }}</button>
+
+        <span v-else class="changelog-ellipsis">
+            <button
+                class="changelog-page-button"
+                @click="togglePageJump(item)"
+            >...</button>
+
+            <form
+                v-if="activeEllipsis === item"
+                class="changelog-page-jump"
+                @submit.prevent="jumpToPage"
+            >
+                <input
+                    v-model="pageJump"
+                    type="number"
+                    min="1"
+                    :max="pageCount"
+                    placeholder="Page"
+                    aria-label="Page number"
+                    required
+                />
+
+                <button
+                    class="changelog-page-button"
+                    type="submit"
+                >Go</button>
+            </form>
         </span>
+    </template>
 
-        <button class="btn"
-            :disabled="currentPage === totalPages"
-            @click="goToPage(currentPage + 1)">
-            Next
-        </button>
-    </div>
+    <button
+        class="changelog-page-button"
+        :disabled="currentPage === pageCount"
+        @click="goToPage(currentPage + 1)"
+    >Next →</button>
+</nav>
 </section>
 
             </div>
