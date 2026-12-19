@@ -296,3 +296,12 @@ main.page-list {
 .copy-id:hover {
     color: #6c0352;
 }
+.stats a {
+    color: inherit;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.stats a:hover {
+    color: #6c0352;
+}
