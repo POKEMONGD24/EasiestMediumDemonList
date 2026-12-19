@@ -1,15 +1,25 @@
 
 import { fetchEditors } from '../content.js';
+import { store } from '../main.js';
 
+const roleIconMap = {
+    owner: 'crown',
+    admin: 'user-gear',
+    helper: 'user-shield',
+    dev: 'code',
+    trial: 'user-lock',
+};
 export default {
-    data: () => ({
-        editors: [],
-        changelog: [],
-        levelCount: 0,
-        loading: true,
-        currentPage: 1,
-        itemsPerPage: 10,
-    }),
+data: () => ({
+    editors: [],
+    changelog: [],
+    levelCount: 0,
+    loading: true,
+    currentPage: 1,
+    itemsPerPage: 10,
+    roleIconMap,
+    store,
+}),
 
     computed: {
         totalPages() {
@@ -201,7 +211,26 @@ export default {
                         <hr class="divider">
                     </h2>
 
-                    <ul class="home-staff">
+                    <ol class="home-staff">
+    <li v-for="editor in editors" :key="editor.name">
+        <img
+            :src="`/assets/${roleIconMap[editor.role]}${store.dark ? '-dark' : ''}.svg`"
+            :alt="editor.role"
+        >
+
+        <a
+            v-if="editor.link"
+            class="type-label-lg"
+            :href="editor.link"
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+            {{ editor.name }}
+        </a>
+
+        <p v-else>{{ editor.name }}</p>
+    </li>
+</ol>
 
                         <li
                             v-for="editor in editors"
