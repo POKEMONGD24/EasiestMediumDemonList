@@ -1,6 +1,6 @@
 
 const rawChangelog = `
-18/12/26 was raised from D53 to D45, above Degenerate (2Lethargic) and below Aeon Flux
+18/12/26 54l4d54ndw1ch was raised from D53 to D45, above Degenerate (2Lethargic) and below Aeon Flux
 18/12/26 DEVIL GIRL was raised from #86 to #62, above That Foggy Roam and below Morphoss
 18/12/26 lwyn was placed at #28, above TIME LEAPER and below How To Bring Life, pushing Sugar HIGH into Legacy
 
