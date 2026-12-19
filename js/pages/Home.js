@@ -202,9 +202,6 @@ jumpToPage() {
         Changelog
         <hr class="divider">
     </h2>
-<label class="changelog-search-label" for="home-changelog-search">
-    Search level history
-</label>
 
 <input
     id="home-changelog-search"
