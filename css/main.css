@@ -134,3 +134,33 @@ input[type="checkbox"] {
 .stats li {
     flex: 1;
 }
+/* Firefox */
+* {
+    scrollbar-width: thin !important;
+    scrollbar-color: rgba(160, 160, 160, 0.6) transparent !important;
+}
+
+/* Chromium based and Safari browsers*/
+*::-webkit-scrollbar {
+    width: 6px !important;
+    height: 6px !important;
+}
+
+*::-webkit-scrollbar-track {
+    background: transparent !important;
+}
+
+*::-webkit-scrollbar-thumb {
+    background: rgba(160, 160, 160, 0.6) !important;
+    border-radius: 999px !important;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+    background: rgba(160, 160, 160, 0.8) !important;
+}
+
+*::-webkit-scrollbar-button {
+    display: none !important;
+    width: 0 !important;
+    height: 0 !important;
+}
