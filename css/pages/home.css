@@ -32,7 +32,9 @@ main.page-home {
     border-radius: 20px;
     padding: 1.5rem;
 }
-
+.meta-container h2 {
+    text-align: center;
+}
 /* Welcome panel */
 
 .text-container {
@@ -149,8 +151,6 @@ main.page-home {
     gap: 1.25rem;
     min-width: 0;
 }
-
-/* Weekly demon */
 
 /* Weekly Demons */
 
