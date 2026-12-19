@@ -73,65 +73,32 @@ mounted() {
     this.entries = [...changelogEntries];
     this.loading = false;
 },
-    methods: {
-formatDate(date) {
-    if (!date) return 'Unknown date';
-    return date.split("-").reverse().join("-");
-},
+methods: {
+    embed,
 
-description(entry) {
-    const from = entry.fromRank;
-    const to = entry.toRank;
-    
-const position = (entry.aboveLevel && entry.belowLevel)
-    ? ` below ${entry.aboveLevel} and above ${entry.belowLevel}`
-    : entry.aboveLevel
-        ? ` below ${entry.aboveLevel}`
-        : entry.belowLevel
-            ? ` above ${entry.belowLevel}`
-            : '';
-
-if (entry.action === 'Placed') {
-    return `placed at #${to}${position}.`;
-}
-
-if (entry.action === 'Removed') {
-    return `removed from #${from}.`;
-}
-
-if (entry.action === 'Moved') {
-    return `moved from #${from} to #${to}${position}.`;
-}
-
-if (entry.action === 'Promoted') {
-    return `has been moved to #${to}${entry.toList ? ` on the ${entry.toList}` : ''}${position} due to promotion.`;
-}
-
-if (entry.action === 'Demoted') {
-    return `has been moved to the ${entry.toList || 'Legacy List'} due to demotion.`;
-}
-
-    return entry.detail || 'List updated.';
-},
-        togglePageJump(ellipsis) {
-    this.activeEllipsis =
-        this.activeEllipsis === ellipsis ? '' : ellipsis;
-    this.pageJump = '';
-},
-
-jumpToPage() {
-    const page = Number(this.pageJump);
-
-    if (Number.isInteger(page) && page >= 1 && page <= this.pageCount) {
-        this.goToPage(page);
-        this.activeEllipsis = '';
+    togglePageJump(ellipsis) {
+        this.activeEllipsis =
+            this.activeEllipsis === ellipsis ? '' : ellipsis;
         this.pageJump = '';
-    }
-},
-        goToPage(page) {
-            this.currentPage = Math.min(this.pageCount, Math.max(1, page));
-        },
     },
+
+    jumpToPage() {
+        const page = Number(this.pageJump);
+
+        if (Number.isInteger(page) && page >= 1 && page <= this.pageCount) {
+            this.goToPage(page);
+            this.activeEllipsis = '';
+            this.pageJump = '';
+        }
+    },
+
+    goToPage(page) {
+        this.currentPage = Math.max(
+            1,
+            Math.min(this.pageCount, page)
+        );
+    },
+},
     template: `
         <main class="page-changelog">
             <section class="changelog-panel">
