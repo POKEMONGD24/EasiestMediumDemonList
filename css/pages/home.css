@@ -210,7 +210,12 @@ main.page-home {
     padding: 0;
     margin-top: 1.5rem;
 }
-
+.home-staff {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
 .home-staff li {
     display: flex;
     align-items: center;
