@@ -112,7 +112,6 @@ export default {
                             </li>
                         </ul>
 
-                        <ul class="stats extra-stats">
 <ul class="stats extra-stats">
 <li>
     <div class="type-title-sm">Tier</div>
