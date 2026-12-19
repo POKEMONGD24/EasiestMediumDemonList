@@ -166,19 +166,21 @@ main.page-home {
     background: var(--color-background);
     border-radius: 12px;
     min-width: 0;
+    text-align: center;
 }
 
 .weekly-demon h3 {
-    font-size: 1.05rem;
+    font-size: 1.3rem;
     font-weight: 700;
     overflow-wrap: anywhere;
+    margin-top: 1rem;
 }
 
 .weekly-creator,
 .weekly-id {
-    font-size: 0.85rem;
-    margin-top: 0.35rem;
-    opacity: 0.7;
+    font-size: 1rem;
+    margin-top: 0.5rem;
+    opacity: 0.8;
 }
 
 .weekly-showcase {
