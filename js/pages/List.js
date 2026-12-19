@@ -114,26 +114,26 @@ export default {
 
                         <ul class="stats extra-stats">
 <ul class="stats extra-stats">
-    <li>
-        <div class="type-title-sm">Tier</div>
+<li>
+    <div class="type-title-sm">Tier</div>
+    <p>
         <a
             :href="'https://gdladder.com/level/' + level.id"
             target="_blank"
             rel="noopener noreferrer"
-        >
-            {{ level.tier }}
-        </a>
-    </li>
-    <li>
-        <div class="type-title-sm">Enjoyment</div>
+        >{{ level.tier }}</a>
+    </p>
+</li>
+<li>
+    <div class="type-title-sm">Enjoyment</div>
+    <p>
         <a
             :href="'https://gdladder.com/level/' + level.id"
             target="_blank"
             rel="noopener noreferrer"
-        >
-            {{ level.enjoyment }}
-        </a>
-    </li>
+        >{{ level.enjoyment }}</a>
+    </p>
+</li>
 
                             <li>
                                 <div class="type-title-sm">Length</div>
