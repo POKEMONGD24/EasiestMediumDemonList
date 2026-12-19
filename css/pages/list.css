@@ -306,7 +306,9 @@ main.page-list {
     color: #6c0352;
 }
 .stats a {
-    font: Lexend Deca;
+    font-family: 'Lexend Deca', sans-serif;
+    font-size: inherit;
+    font-weight: inherit;
     color: inherit;
     text-decoration: none;
 }
