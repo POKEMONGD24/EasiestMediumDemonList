@@ -231,18 +231,6 @@ data: () => ({
                             <p v-else>{{ editor.name }}</p>
                         </li>
                     </ol>
-
-                </section>
-
-                <section class="meta-container list-stats">
-
-                    <h2>List Statistics</h2>
-
-                    <p>
-                        <strong>{{ levelCount }}</strong>
-                        levels currently listed
-                    </p>
-
                 </section>
 
             </aside>
