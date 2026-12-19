@@ -105,7 +105,7 @@ async mounted() {
                 <section class="text-container">
                     <h1>
                         Welcome to the
-                        <span class="gradient-text">EMDL</span>!
+                        <span class="text">EMDL</span>!
                     </h1>
 
                     <hr class="divider">
