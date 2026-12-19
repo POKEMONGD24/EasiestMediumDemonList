@@ -22,6 +22,20 @@ data: () => ({
     pageJump: '',
     activeEllipsis: '',
     error: '',
+    weeklyDemons: [
+    {
+        name: 'Demon 1',
+        id: '',
+    },
+    {
+        name: 'Demon 2',
+        id: '',
+    },
+    {
+        name: 'Demon 3',
+        id: '',
+    },
+],
 }),
 
 
@@ -298,22 +312,46 @@ jumpToPage() {
 
             <aside class="side-container">
 
-                <section class="weekly-container">
+<section class="weekly-container">
 
-                    <h2>
-                        Weekly Demon
-                        <hr class="divider">
-                    </h2>
+    <h2>
+        Weekly Demons
+        <hr class="divider">
+    </h2>
 
-                    <div class="weekly-placeholder">
-                        <span>Coming soon</span>
-                    </div>
+    <div class="weekly-demons">
 
-                    <p class="type-label-md">
-                        The weekly featured demon will appear here.
-                    </p>
+        <div
+            class="weekly-demon"
+            v-for="(demon, index) in weeklyDemons"
+            :key="demon.id"
+        >
 
-                </section>
+            <h3>{{ demon.name }}</h3>
+
+            <p class="weekly-creator">
+                By {{ demon.creator }}
+            </p>
+
+            <p class="weekly-id">
+                ID: {{ demon.id }}
+            </p>
+
+            <div class="weekly-showcase" v-if="demon.showcase">
+                <iframe
+                    :src="demon.showcase"
+                    :title="demon.name + ' showcase'"
+                    loading="lazy"
+                    allowfullscreen
+                    referrerpolicy="strict-origin-when-cross-origin"
+                ></iframe>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
 
                 <section class="meta-container">
 
