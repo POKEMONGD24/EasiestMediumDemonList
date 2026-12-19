@@ -332,17 +332,6 @@ jumpToPage() {
             v-for="(demon, index) in weeklyDemons"
             :key="demon.id"
         >
-
-            <h3>{{ demon.name }}</h3>
-
-            <p class="weekly-creator">
-                By {{ demon.creator }}
-            </p>
-
-            <p class="weekly-id">
-                ID: {{ demon.id }}
-            </p>
-
             <div class="weekly-showcase" v-if="demon.showcase">
                 <iframe
                     :src="demon.showcase"
@@ -352,7 +341,15 @@ jumpToPage() {
                     referrerpolicy="strict-origin-when-cross-origin"
                 ></iframe>
             </div>
+            <h3>{{ demon.name }}</h3>
 
+            <p class="weekly-creator">
+                By {{ demon.creator }}
+            </p>
+
+            <p class="weekly-id">
+                ID: {{ demon.id }}
+            </p>
         </div>
 
     </div>
