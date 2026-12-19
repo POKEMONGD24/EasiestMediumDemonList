@@ -8,6 +8,7 @@ main.page-home {
     padding: 1.5rem;
     height: auto;
     flex: 1 0 auto;
+    min-height: 0;
     align-items: start;
     min-width: 0;
 }
