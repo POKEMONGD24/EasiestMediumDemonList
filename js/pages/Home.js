@@ -24,16 +24,22 @@ data: () => ({
     error: '',
     weeklyDemons: [
     {
-        name: 'Demon 1',
-        id: '',
+        name: 'Final Step',
+        creator: 'Gw Jumper',
+        id: '659434',
+        showcase: 'https://youtu.be/embed/G1VklTjvy9A',
     },
     {
-        name: 'Demon 2',
-        id: '',
+        name: 'Iridescent Mania',
+        creator: 'coldpot',
+        id: '93069861',
+        showcase: 'https://youtu.be/embed/N8rKOcCyN3g',
     },
     {
-        name: 'Demon 3',
-        id: '',
+        name: 'This Journey',
+        creator: 'JuanMiguelXD',
+        id: '112007768',
+        showcase: 'https://youtu.be/embed/cedQo-CqZx0',
     },
 ],
 }),
