@@ -326,13 +326,19 @@ jumpToPage() {
         <hr class="divider">
     </h2>
 
-    <div class="weekly-demons">
+<div class="weekly-demons">
 
-        <div
-            class="weekly-demon"
-            v-for="(demon, index) in weeklyDemons"
-            :key="demon.id"
-        >
+    <details
+        class="weekly-demon"
+        v-for="(demon, index) in weeklyDemons"
+        :key="demon.id"
+    >
+        <summary>
+            Weekly {{ index + 1 }}
+            <span class="fold-arrow">▼</span>
+        </summary>
+
+        <div class="weekly-content">
             <div class="weekly-showcase" v-if="demon.showcase">
                 <iframe
                     :src="embed(demon.showcase)"
@@ -342,6 +348,7 @@ jumpToPage() {
                     referrerpolicy="strict-origin-when-cross-origin"
                 ></iframe>
             </div>
+
             <h3>{{ demon.name }}</h3>
 
             <p class="weekly-creator">
@@ -352,6 +359,9 @@ jumpToPage() {
                 ID: {{ demon.id }}
             </p>
         </div>
+    </details>
+
+</div>
 
     </div>
 
