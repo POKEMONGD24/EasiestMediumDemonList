@@ -207,11 +207,10 @@ async mounted() {
 
                     <ol class="home-staff">
                         <li v-for="editor in editors" :key="editor.name">
-                            <img
-                                :src="`/assets/${roleIconMap[editor.role]}${store.dark ? '-dark' : ''}.svg`"
-                                :alt="editor.role"
-                            >
-
+<img
+    :src="'/assets/' + roleIconMap[editor.role] + (store.dark ? '-dark' : '') + '.svg'"
+    :alt="editor.role"
+>
                             <a
                                 v-if="editor.link"
                                 class="type-label-lg"
