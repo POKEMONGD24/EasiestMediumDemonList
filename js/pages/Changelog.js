@@ -139,7 +139,14 @@ if (entry.action === 'Demoted') {
                     <h1>Changelog</h1>
                     <p>Backtracking unfinished, please use the spreadsheet instead. Shameless copy of TMDL.</p>
                 </div>
-
+<input
+    id="changelog-search"
+    class="changelog-search"
+    type="search"
+    v-model="search"
+    placeholder="Search..."
+    autocomplete="off"
+/>
                 <div v-if="loading" class="changelog-message">Loading changelog…</div>
                 <div v-else-if="error" class="changelog-message changelog-error">{{ error }}</div>
                 <div v-else-if="filteredEntries.length === 0" class="changelog-message">
