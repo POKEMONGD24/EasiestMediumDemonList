@@ -140,20 +140,6 @@ if (entry.action === 'Demoted') {
                     <p>Backtracking unfinished, please use the spreadsheet instead. Shameless copy of TMDL.</p>
                 </div>
 
-                <label class="changelog-search-label" for="changelog-search">Search level history</label>
-                <input
-                    id="changelog-search"
-                    class="changelog-search"
-                    type="search"
-                    v-model="search"
-                    placeholder="Search levels by name..."
-                    autocomplete="off"
-                />
-                <p class="changelog-count">
-                    {{ filteredEntries.length }} {{ filteredEntries.length === 1 ? 'change' : 'changes' }}
-                    <template v-if="search"> for “{{ search }}”</template>
-                </p>
-
                 <div v-if="loading" class="changelog-message">Loading changelog…</div>
                 <div v-else-if="error" class="changelog-message changelog-error">{{ error }}</div>
                 <div v-else-if="filteredEntries.length === 0" class="changelog-message">
