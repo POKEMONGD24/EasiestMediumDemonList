@@ -1,3 +1,4 @@
+import { changelogEntries } from '../changelog.js';
 export default {
     data: () => ({
         entries: [],
