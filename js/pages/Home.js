@@ -13,7 +13,6 @@ export default {
 data: () => ({
     editors: [],
     changelog: [],
-    levelCount: 0,
     loading: true,
     currentPage: 1,
     itemsPerPage: 10,
@@ -46,12 +45,6 @@ data: () => ({
                 if (!r.ok) throw new Error('Changelog unavailable');
                 return r.json();
             }).catch(() => []),
-
-            fetch('/data/_list-summary.json').then(r => {
-                if (!r.ok) throw new Error('List unavailable');
-                return r.json();
-            }).catch(() => []),
-        ]);
 
         this.editors = editors || [];
 
