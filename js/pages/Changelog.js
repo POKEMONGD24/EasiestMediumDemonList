@@ -11,14 +11,15 @@ export default {
         error: '',
     }),
 computed: {
-    filteredEntries() {
-        const query = this.search.trim().toLocaleLowerCase();
-        if (!query) return this.entries;
+filteredEntries() {
+    const query = this.search.trim().toLocaleLowerCase();
 
-        return this.entries.filter(entry =>
-            (entry.level || '').toLocaleLowerCase().includes(query)
-        );
-    },
+    if (!query) return this.entries;
+
+    return this.entries.filter(entry =>
+        entry.message.toLocaleLowerCase().includes(query)
+    );
+},
     paginationItems() {
     const total = this.pageCount;
     const current = this.currentPage;
@@ -68,24 +69,10 @@ computed: {
             if (this.currentPage > nextPageCount) this.currentPage = nextPageCount;
         },
     },
-    async mounted() {
-        try {
-            const response = await fetch('/data/_changelog.json', { cache: 'no-store' });
-            if (!response.ok) throw new Error(`HTTP ${response.status}`);
-            const data = await response.json();
-            this.entries = Array.isArray(data)
-                ? data.slice().sort((a, b) =>
-                    (b.date || '').localeCompare(a.date || '') ||
-                    (b.id || 0) - (a.id || 0)
-                )
-                : [];
-        } catch (error) {
-            this.error = 'Could not load changelog history. Please try again later.';
-            console.error('Failed to load changelog:', error);
-        } finally {
-            this.loading = false;
-        }
-    },
+mounted() {
+    this.entries = [...changelogEntries];
+    this.loading = false;
+},
     methods: {
 formatDate(date) {
     if (!date) return 'Unknown date';
@@ -173,14 +160,14 @@ jumpToPage() {
                     {{ search ? 'No changelogs found for this level.' : 'No changes have been recorded yet. Future list updates will appear here.' }}
                 </div>
 
-                <ol v-else class="changelog-entries">
-                    <li v-for="entry in paginatedEntries" :key="entry.id" class="changelog-entry"> 
-                        <div class="changelog-entry-line"> 
-                           <time class="changelog-date" :datetime="entry.date">{{ formatDate(entry.date) }}
-                           </time> <p><strong>{{ entry.level }}</strong> {{ description(entry) }}</p> 
-                        </div> 
-                    </li>
-                </ol>
+<li v-for="entry in paginatedEntries" :key="entry.id" class="changelog-entry">
+    <div class="changelog-entry-line">
+        <time class="changelog-date" :datetime="entry.isoDate">
+            {{ entry.date }}
+        </time>
+        <p>{{ entry.message }}</p>
+    </div>
+</li>
 
 <nav v-if="!loading && !error && pageCount > 1" class="changelog-pagination" aria-label="Changelog pages">
     <button
