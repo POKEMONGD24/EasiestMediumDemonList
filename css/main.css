@@ -38,21 +38,19 @@ header.dark {
 
 html,
 body {
-    min-height: 100%;
-}
-
-.root {
-    min-height: 100vh;
-    height: auto;
+    height: 100%;
+    margin: 0;
 }
 
 .root {
     display: flex;
     flex-direction: column;
-    margin: 0;
+    height: 100vh;
+    min-height: 0;
+    overflow: hidden;
     background-color: var(--color-background);
     color: var(--color-on-background);
-} 
+}
 
 .surface {
     background-color: var(--color-background);
@@ -67,6 +65,11 @@ main {
             1fr
         );
     column-gap: 2rem;
+}
+header {
+    position: relative;
+    z-index: 100;
+    flex: 0 0 4rem;
 }
 header {
     padding: 0;
