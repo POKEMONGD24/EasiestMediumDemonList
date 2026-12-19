@@ -120,17 +120,8 @@ async mounted() {
     this.loading = false;
 },
 
-    this.editors = editors || [];
-
-    this.changelog = Array.isArray(changelog)
-        ? changelog.slice().sort((a, b) =>
-            (b.date || '').localeCompare(a.date || '') ||
-            (b.id || 0) - (a.id || 0)
-        )
-        : [];
-
-    this.loading = false;
-},
+methods: {
+    embed,
 
     methods: {
         embed,
