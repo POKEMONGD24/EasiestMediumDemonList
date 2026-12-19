@@ -334,7 +334,7 @@ jumpToPage() {
         :key="demon.id"
     >
         <summary>
-            Weekly {{ index + 1 }}
+            {{ demon.name }}
             <span class="fold-arrow">▼</span>
         </summary>
 
