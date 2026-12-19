@@ -18,26 +18,62 @@ data: () => ({
     itemsPerPage: 10,
     roleIconMap,
     store,
+    search: '',
+    pageJump: '',
+    activeEllipsis: '',
+    error: '',
 }),
 
-    computed: {
-        totalPages() {
-            return Math.max(
-                1,
-                Math.ceil(this.changelog.length / this.itemsPerPage)
-            );
-        },
+computed: {
+    filteredChangelog() {
+        const query = this.search.trim().toLocaleLowerCase();
 
-        paginatedChangelog() {
-            const start = (this.currentPage - 1) * this.itemsPerPage;
+        if (!query) return this.changelog;
 
-            return this.changelog.slice(
-                start,
-                start + this.itemsPerPage
-            );
-        },
+        return this.changelog.filter(entry =>
+            (entry.level || '').toLocaleLowerCase().includes(query)
+        );
     },
 
+    pageCount() {
+        return Math.max(
+            1,
+            Math.ceil(this.filteredChangelog.length / this.itemsPerPage)
+        );
+    },
+
+    paginatedChangelog() {
+        const start = (this.currentPage - 1) * this.itemsPerPage;
+
+        return this.filteredChangelog.slice(
+            start,
+            start + this.itemsPerPage
+        );
+    },
+
+    paginationItems() {
+        const total = this.pageCount;
+        const current = this.currentPage;
+
+        if (total <= 7) {
+            return Array.from({ length: total }, (_, i) => i + 1);
+        }
+
+        if (current <= 4) {
+            return [1, 2, 3, 4, 5, 'ellipsis', total];
+        }
+
+        if (current >= total - 3) {
+            return [1, 'ellipsis', total - 4, total - 3, total - 2, total - 1, total];
+        }
+
+        return [
+            1, 'ellipsis',
+            current - 1, current, current + 1,
+            'ellipsis-end', total
+        ];
+    },
+},
 async mounted() {
     const [editors, changelog] = await Promise.all([
         fetchEditors(),
