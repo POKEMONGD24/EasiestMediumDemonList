@@ -312,3 +312,12 @@ main.page-list {
     color: inherit;
     text-decoration: none;
 }
+.stats p a {
+    font: inherit;
+    color: inherit;
+    text-decoration: none;
+}
+
+.stats p a:hover {
+    color: #6c0352;
+}
