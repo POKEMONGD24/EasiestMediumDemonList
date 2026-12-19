@@ -1,6 +1,42 @@
 
 const rawChangelog = `
+18/12/26 was raised from D53 to D45, above Degenerate (2Lethargic) and below Aeon Flux
+18/12/26 DEVIL GIRL was raised from #86 to #62, above That Foggy Roam and below Morphoss
+18/12/26 lwyn was placed at #28, above TIME LEAPER and below How To Bring Life, pushing Sugar HIGH into Legacy
 
+16/12/26 Get Get Get was placed at #31, above Dont question it and below Matrix, pushing Pokemon Showdown into Legacy
+16/12/26 128 reason was placed at #22, above Apokalypsa and below digitaverse, pushing Horror Nights into Legacy
+
+13/12/26 MKEITSTP153 was raised from Legacy to #125, above Turn To Page and below Theory of Jumping, pushing Aether Construct into Legacy
+13/12/26 Banca Mediolanum was placed at #69, above nothing world and below Typhoon, pushing Warp Drive into Legacy
+13/12/26 How To Bring Life was placed at #26, above TIME LEAPER and below outpost zimonja, pushing FortnitePixelDash17 into Legacy
+
+12/12/26 Holodilnik was removed from #59 due to demotion and placed at D37, above Breakout and below ei vai loz, bringing Aether Construct back to the list
+12/12/26 Shifter was raised from #38 to #36, above Void of Time and below EvW
+
+9/12/26 Hexagon Universe was placed at #86, above Generation Arcade and below Charivny Prigody, pushing Hyperstellar into Legacy
+9/12/26 Electroman Heist was placed at #80, above PAST THE STARS and below Amnesty, pushing Aether Construct into Legacy
+9/12/26 outpost zimonja was raised from #31 to #25, above TIME LEAPER and below The Negative
+
+6/12/26 Golden Haze and The Red Room were swapped, with The Red Room above at D6
+6/12/26 Deep Blue Sea (TimeRed) was lowered from D84 to D91, above Chakra and below Accord
+6/12/26 Sugar HIGH was raised from Legacy to #143, above Horror Nights and below DEMON PARK, pushing MKEITSTP153 into Legacy
+6/12/26 art garden was placed at #4, above Neverender and below Coaster of Doom, pushing Jang Wonyoung into Legacy
+
+5/12/26 No Time To Die was removed from #205 due to demotion and placed at D5, above Golden Haze and below Jive
+5/12/26 UNSPEAKABLE was raised from D29 to D27, above Macula ii and below TOUCH THE ORBS BUB
+5/12/26 S 0veee42 was placed at #116, above Zig Zag and below DEATHCAMP, pushing ice on fire back into Legacy
+5/12/26 goldie combustion was placed at #95, above cycle of everything and below Chasing Stars, pushing Clementine back into Legacy
+5/12/26 HELIOS was placed at #75, above Thundering Pulse and below Minecraft Stories, pushing Fantasy Park into Legacy
+
+3/12/26 November gallery was removed from #65 due to demotion and placed at D30, above Spacetime Error and below Winterlude (SleyGD), bringing ice on fire back to the list
+3/12/26 Bad habit was lowered from D98 to D103, above Aurora and below first day
+3/12/26 Boxing Boxes was raised from #100 to #92, above VVVVV and below Me map
+
+1/12/26 Degenerate (2Lethargic) was lowered from D39 to D42, above Mystic Quest and below Aeon Flux
+1/12/26 Dumal and Iodine were blacklisted from the list, bringing ice on fire back to the list
+1/12/26 November gallery was placed at #65, above BEATWORLD and below THE DEMON RUSH, pushing ice on fire back into Legacy
+1/12/26 Comi Maid was raised from #28 to #6, above Autopistas Extremas and below Noel Electra
 
 30/11/26 Amnesty was raised from #81 to #78, above PAST THE STARS and below TrtureD HearT
 30/11/26 Pokoj s Hodinami was lowered from #110 to #138, above ToE 2 v2 and below Hana
@@ -24,7 +60,7 @@ const rawChangelog = `
 20/11/26 Chasing Stars was raised from #109 to #94, above cycle of everything and below VVVVV
 20/11/26 mens et anima was removed from #14 due to demotion and placed at D70, above MEGABITE and below Xuxa, bringing How We Win back to the list
 20/11/26 The Winter Ends was removed from #30 due to demotion and placed at D50, above Tirami II and below Under the Same Sky, bringing ice on fire back to the list
-20/11/26 Break the System was removed from #8 due to demotion and placed at D79, above OwnSelfduggedGrave and below New Again, bringing Clementnie back to the list
+20/11/26 Break the System was removed from #8 due to demotion and placed at D79, above OwnSelfduggedGrave and below New Again, bringing Clementine back to the list
 
 19/11/26 XPloring was lowered from #40 to #59, above Morphoss and below Deadly Games
 19/11/26 Morphoss and Deadly Games were swapped, with Deadly Games above at #59
