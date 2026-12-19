@@ -294,7 +294,7 @@ main.page-list {
 }
 
 .copy-id:hover {
-    color: #6c0352;
+    color: #ea05b1;
 }
 .stats a {
     color: inherit;
@@ -303,7 +303,7 @@ main.page-list {
 }
 
 .stats a:hover {
-    color: #6c0352;
+    color: #ea05b1;
 }
 .stats a {
     font-family: 'Lexend Deca', sans-serif;
@@ -319,5 +319,5 @@ main.page-list {
 }
 
 .stats p a:hover {
-    color: #6c0352;
+    color: #ea05b1;
 }
