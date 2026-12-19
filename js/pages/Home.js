@@ -234,35 +234,6 @@ data: () => ({
 
                 </section>
 
-                        <li
-                            v-for="editor in editors"
-                            :key="editor.name"
-                        >
-                            <span
-                                class="staff-role"
-                                :class="'role-' + editor.role"
-                            >
-                                {{ editor.role }}
-                            </span>
-
-                            <a
-                                v-if="editor.link"
-                                :href="editor.link"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                            >
-                                {{ editor.name }}
-                            </a>
-
-                            <span v-else>
-                                {{ editor.name }}
-                            </span>
-                        </li>
-
-                    </ul>
-
-                </section>
-
                 <section class="meta-container list-stats">
 
                     <h2>List Statistics</h2>
