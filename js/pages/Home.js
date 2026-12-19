@@ -24,6 +24,7 @@ data: () => ({
     error: '',
 }),
 
+
 computed: {
     filteredChangelog() {
         const query = this.search.trim().toLocaleLowerCase();
@@ -34,17 +35,7 @@ computed: {
             (entry.level || '').toLocaleLowerCase().includes(query)
         );
     },
-    watch: {
-    search() {
-        this.currentPage = 1;
-    },
 
-    pageCount(nextPageCount) {
-        if (this.currentPage > nextPageCount) {
-            this.currentPage = nextPageCount;
-        }
-    },
-},
     pageCount() {
         return Math.max(
             1,
@@ -84,6 +75,19 @@ computed: {
         ];
     },
 },
+
+watch: {
+    search() {
+        this.currentPage = 1;
+    },
+
+    pageCount(nextPageCount) {
+        if (this.currentPage > nextPageCount) {
+            this.currentPage = nextPageCount;
+        }
+    },
+},
+
 async mounted() {
     const [editors, changelog] = await Promise.all([
         fetchEditors(),
@@ -151,7 +155,7 @@ async mounted() {
         goToPage(page) {
             this.currentPage = Math.max(
                 1,
-                Math.min(this.totalPages, page)
+                Math.min(this.pageCount, page)
             );
         },
     },
@@ -194,7 +198,7 @@ async mounted() {
 
                 <strong>{{ entry.level }}</strong>
 
-                {{ getDescription(entry) }}
+                {{ description(entry) }}
             </p>
         </li>
     </ol>
