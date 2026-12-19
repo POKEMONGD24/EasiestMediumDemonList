@@ -201,7 +201,7 @@ main.page-home {
     inset: 0;
 }
 
-/* Foldable weekly entries */
+/* Foldable weeklys */
 
 .weekly-demon {
     padding: 0;
@@ -234,6 +234,9 @@ main.page-home {
 
 .weekly-content {
     padding: 0 1rem 1rem;
+}
+.weekly-demon summary {
+    font-family: 'Lexend Deca', sans-serif;
 }
 /* Staff */
 
