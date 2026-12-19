@@ -34,7 +34,17 @@ computed: {
             (entry.level || '').toLocaleLowerCase().includes(query)
         );
     },
+    watch: {
+    search() {
+        this.currentPage = 1;
+    },
 
+    pageCount(nextPageCount) {
+        if (this.currentPage > nextPageCount) {
+            this.currentPage = nextPageCount;
+        }
+    },
+},
     pageCount() {
         return Math.max(
             1,
@@ -103,27 +113,40 @@ async mounted() {
             return date.split('-').reverse().join('/');
         },
 
-        getDescription(entry) {
-            switch (entry.action) {
-                case 'Placed':
-                    return `placed at #${entry.toRank}.`;
+       description(entry) {
+    const from = entry.fromRank;
+    const to = entry.toRank;
 
-                case 'Removed':
-                    return 'removed from the list.';
+    const position = (entry.aboveLevel && entry.belowLevel)
+        ? ` below ${entry.aboveLevel} and above ${entry.belowLevel}`
+        : entry.aboveLevel
+            ? ` below ${entry.aboveLevel}`
+            : entry.belowLevel
+                ? ` above ${entry.belowLevel}`
+                : '';
 
-                case 'Moved':
-                    return `moved from #${entry.fromRank} to #${entry.toRank}.`;
+    if (entry.action === 'Placed') {
+        return `placed at #${to}${position}.`;
+    }
 
-                case 'Promoted':
-                    return `promoted to ${entry.toList}.`;
+    if (entry.action === 'Removed') {
+        return `removed from #${from}.`;
+    }
 
-                case 'Demoted':
-                    return `demoted to ${entry.toList}.`;
+    if (entry.action === 'Moved') {
+        return `moved from #${from} to #${to}${position}.`;
+    }
 
-                default:
-                    return 'list updated.';
-            }
-        },
+    if (entry.action === 'Promoted') {
+        return `has been moved to #${to}${entry.toList ? ` on the ${entry.toList}` : ''}${position} due to promotion.`;
+    }
+
+    if (entry.action === 'Demoted') {
+        return `has been moved to the ${entry.toList || 'Legacy List'} due to demotion.`;
+    }
+
+    return entry.detail || 'List updated.';
+},
 
         goToPage(page) {
             this.currentPage = Math.max(
