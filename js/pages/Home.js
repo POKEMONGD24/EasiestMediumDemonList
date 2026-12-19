@@ -1,4 +1,4 @@
-
+import { embed } from '../util.js';
 import { fetchEditors } from '../content.js';
 import { store } from '../main.js';
 
@@ -132,6 +132,7 @@ async mounted() {
 },
 
     methods: {
+        embed,
         formatDate(date) {
             if (!date) return '';
             return date.split('-').reverse().join('/');
@@ -334,7 +335,7 @@ jumpToPage() {
         >
             <div class="weekly-showcase" v-if="demon.showcase">
                 <iframe
-                    :src="demon.showcase"
+                    :src="embed(demon.showcase)"
                     :title="demon.name + ' showcase'"
                     loading="lazy"
                     allowfullscreen
