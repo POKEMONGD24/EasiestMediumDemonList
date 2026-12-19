@@ -1,3 +1,4 @@
+import { changelogEntries } from '../changelog.js';
 import { embed } from '../util.js';
 import { fetchEditors } from '../content.js';
 import { store } from '../main.js';
@@ -46,15 +47,15 @@ data: () => ({
 
 
 computed: {
-    filteredChangelog() {
-        const query = this.search.trim().toLocaleLowerCase();
+filteredChangelog() {
+    const query = this.search.trim().toLocaleLowerCase();
 
-        if (!query) return this.changelog;
+    if (!query) return this.changelog;
 
-        return this.changelog.filter(entry =>
-            (entry.level || '').toLocaleLowerCase().includes(query)
-        );
-    },
+    return this.changelog.filter(entry =>
+        entry.message.toLocaleLowerCase().includes(query)
+    );
+},
 
     pageCount() {
         return Math.max(
@@ -109,15 +110,15 @@ watch: {
 },
 
 async mounted() {
-    const [editors, changelog] = await Promise.all([
-        fetchEditors(),
-        fetch('/data/_changelog.json')
-            .then(r => {
-                if (!r.ok) throw new Error('Changelog unavailable');
-                return r.json();
-            })
-            .catch(() => [])
-    ]);
+    try {
+        this.editors = await fetchEditors() || [];
+    } catch (error) {
+        console.error('Failed to load editors:', error);
+    }
+
+    this.changelog = [...changelogEntries];
+    this.loading = false;
+},
 
     this.editors = editors || [];
 
@@ -245,17 +246,15 @@ jumpToPage() {
     }}
 </p>
    <ol v-else class="home-changelog">
-      <li v-for="entry in paginatedChangelog" :key="entry.id">
-            <p>
-                <span class="change-date">
-                    {{ formatDate(entry.date) }}
-                </span>
+ <li v-for="entry in paginatedChangelog" :key="entry.id">
+    <p>
+        <span class="change-date">
+            {{ entry.date }}
+        </span>
 
-                <strong>{{ entry.level }}</strong>
-
-                {{ description(entry) }}
-            </p>
-        </li>
+        {{ entry.message }}
+    </p>
+ </li>
     </ol>
 
    <nav
