@@ -6,7 +6,8 @@ import ListPacks from './pages/ListPacks.js';
 import Changelog from './pages/Changelog.js';
 
 export default [
-    { path: '/', component: List },
+    { path: '/', component: Home },
+    { path: '/list', component: List },
     { path: '/leaderboard', component: Leaderboard },
     { path: '/roulette', component: Roulette },
     { path: '/packs', component: ListPacks },
