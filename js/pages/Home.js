@@ -38,27 +38,28 @@ data: () => ({
         },
     },
 
-    async mounted() {
-        const [editors, changelog, levels] = await Promise.all([
-            fetchEditors(),
-            fetch('/data/_changelog.json').then(r => {
+async mounted() {
+    const [editors, changelog] = await Promise.all([
+        fetchEditors(),
+        fetch('/data/_changelog.json')
+            .then(r => {
                 if (!r.ok) throw new Error('Changelog unavailable');
                 return r.json();
-            }).catch(() => []),
+            })
+            .catch(() => [])
+    ]);
 
-        this.editors = editors || [];
+    this.editors = editors || [];
 
-        this.changelog = Array.isArray(changelog)
-            ? changelog.slice().sort((a, b) =>
-                (b.date || '').localeCompare(a.date || '') ||
-                (b.id || 0) - (a.id || 0)
-            )
-            : [];
+    this.changelog = Array.isArray(changelog)
+        ? changelog.slice().sort((a, b) =>
+            (b.date || '').localeCompare(a.date || '') ||
+            (b.id || 0) - (a.id || 0)
+        )
+        : [];
 
-        this.levelCount = levels.length || 0;
-
-        this.loading = false;
-    },
+    this.loading = false;
+},
 
     methods: {
         formatDate(date) {
