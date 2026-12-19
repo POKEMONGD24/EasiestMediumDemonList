@@ -212,25 +212,27 @@ data: () => ({
                     </h2>
 
                     <ol class="home-staff">
-    <li v-for="editor in editors" :key="editor.name">
-        <img
-            :src="`/assets/${roleIconMap[editor.role]}${store.dark ? '-dark' : ''}.svg`"
-            :alt="editor.role"
-        >
+                        <li v-for="editor in editors" :key="editor.name">
+                            <img
+                                :src="`/assets/${roleIconMap[editor.role]}${store.dark ? '-dark' : ''}.svg`"
+                                :alt="editor.role"
+                            >
 
-        <a
-            v-if="editor.link"
-            class="type-label-lg"
-            :href="editor.link"
-            target="_blank"
-            rel="noopener noreferrer"
-        >
-            {{ editor.name }}
-        </a>
+                            <a
+                                v-if="editor.link"
+                                class="type-label-lg"
+                                :href="editor.link"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+                                {{ editor.name }}
+                            </a>
 
-        <p v-else>{{ editor.name }}</p>
-    </li>
-</ol>
+                            <p v-else>{{ editor.name }}</p>
+                        </li>
+                    </ol>
+
+                </section>
 
                         <li
                             v-for="editor in editors"
