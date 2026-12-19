@@ -177,7 +177,7 @@ main.page-home {
 .home-staff {
     display: flex;
     flex-direction: column;
-    gap: 0.85rem;
+    gap: 0.75rem;
     list-style: none;
     padding: 0;
     margin-top: 1.5rem;
@@ -186,49 +186,16 @@ main.page-home {
 .home-staff li {
     display: flex;
     align-items: center;
-    justify-content: space-between;
     gap: 0.5rem;
 }
 
-.home-staff a {
-    color: inherit;
-    text-decoration: none;
+.home-staff li img {
+    height: 1.25rem;
 }
 
-.home-staff a:hover {
-    color: var(--color-primary);
+.home-staff li a:hover {
     text-decoration: underline;
 }
-
-.staff-role {
-    font-size: 0.75rem;
-    text-transform: uppercase;
-    opacity: 0.7;
-}
-
-.role-owner {
-    color: #eab308;
-}
-
-.role-helper {
-    color: #38bdf8;
-}
-
-.role-dev {
-    color: #a78bfa;
-}
-
-/* Statistics */
-
-.list-stats {
-    text-align: center;
-}
-
-.list-stats strong {
-    color: var(--color-primary);
-    font-size: 1.5rem;
-}
-
 /* Loading */
 
 .home-loading {
