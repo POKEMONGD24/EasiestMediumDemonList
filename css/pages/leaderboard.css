@@ -123,24 +123,6 @@
     padding-left: 2rem;
     padding-right: 2rem;
 }
-/* Leaderboard scrollbar */
-.page-leaderboard > div {
-    scrollbar-width: thin;
-    scrollbar-color: #888 transparent;
-}
-
-.page-leaderboard > div::-webkit-scrollbar {
-    width: 6px;
-}
-
-.page-leaderboard > div::-webkit-scrollbar-track {
-    background: transparent;
-}
-
-.page-leaderboard > div::-webkit-scrollbar-thumb {
-    background: #888;
-    border-radius: 10px;
-}
 /* Leaderboard search bar */
 .page-leaderboard input {
     background-color: var(--color-background);
