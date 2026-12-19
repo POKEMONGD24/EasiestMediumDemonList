@@ -211,6 +211,15 @@ jumpToPage() {
         Changelog
         <hr class="divider">
     </h2>
+
+<input
+    class="changelog-search"
+    type="search"
+    v-model="search"
+    placeholder="Search..."
+    autocomplete="off"
+/>
+    
 <p v-if="filteredChangelog.length === 0" class="changelog-message">
     {{ search
         ? 'No changelogs found for this level.'
