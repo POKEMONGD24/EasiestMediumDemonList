@@ -346,3 +346,163 @@ body {
         overflow-wrap: anywhere;
     }
 }
+
+/* MOBILE HEADER: TWO ROWS */
+@media (max-width: 800px) {
+    .root > header {
+        display: flex;
+        flex: 0 0 auto;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        height: auto;
+        min-height: 0;
+        padding: 0.4rem 0.5rem 0.25rem;
+        box-sizing: border-box;
+        row-gap: 0.25rem;
+    }
+
+    .root > header .logo {
+        width: 100%;
+        justify-content: center;
+        align-items: baseline;
+        gap: 0.5rem;
+    }
+
+    .root > header .nav {
+        display: flex;
+        width: 100%;
+        min-width: 0;
+        flex: 0 0 100%;
+        flex-wrap: nowrap;
+        align-items: center;
+        justify-content: center;
+        column-gap: 0.15rem;
+    }
+
+    .root > header .nav .nav__tab {
+        flex: 1 1 0;
+        min-width: 0;
+        justify-content: center;
+        white-space: nowrap;
+        font-size: clamp(0.65rem, 2.8vw, 0.85rem);
+        padding: 0.45rem 0.15rem;
+    }
+
+    .root > header .nav .nav__actions {
+        flex: 0 0 auto;
+    }
+
+    .root > header .nav .nav__actions .nav__icon {
+        width: 2rem;
+        height: 2rem;
+    }
+
+    .root > header .nav .nav__actions .nav__icon img {
+        width: 1.15rem;
+        height: 1.15rem;
+    }
+}
+
+/* HOMEPAGE CHANGELOG PANEL */
+@media (max-width: 800px) {
+    .page-home .home-container {
+        display: contents;
+    }
+
+    .page-home .text-container {
+        order: 0;
+    }
+
+    .page-home .side-container {
+        order: 1;
+    }
+
+    .page-home .changelog-container {
+        order: 2;
+        display: flex;
+        flex: 0 0 auto;
+        flex-direction: column;
+        width: 100%;
+        max-width: 100%;
+        align-self: stretch;
+        box-sizing: border-box;
+        background: var(--color-background-hover);
+        border-radius: 20px;
+        padding: 1rem;
+    }
+}
+
+/* LEADERBOARD: STACK BOTH PANELS */
+@media (max-width: 800px) {
+    main.page-leaderboard-container {
+        display: block;
+        height: 0;
+        min-height: 0;
+        flex: 1 1 0;
+        overflow-x: hidden;
+        overflow-y: auto;
+        padding: 0 0.75rem 0.75rem;
+        box-sizing: border-box;
+    }
+
+    .page-leaderboard {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-rows: auto auto auto;
+        width: 100%;
+        height: auto;
+        min-height: 100%;
+        max-width: none;
+        margin: 0;
+        padding: 0;
+        row-gap: 0.75rem;
+        box-sizing: border-box;
+    }
+
+    .page-leaderboard > div {
+        grid-column: 1;
+        grid-row: auto;
+        min-width: 0;
+        overflow: visible;
+    }
+
+    .page-leaderboard .board-container,
+    .page-leaderboard .player-container {
+        width: 100%;
+        margin: 0;
+        padding: 1rem;
+        border-radius: 16px;
+        box-sizing: border-box;
+    }
+
+    .page-leaderboard .board-container {
+        grid-row: 2;
+        max-height: 45vh;
+        overflow-y: auto;
+    }
+
+    .page-leaderboard .player-container {
+        grid-row: 3;
+        overflow: visible;
+    }
+
+    .page-leaderboard .player {
+        min-width: 0;
+        padding-right: 0;
+        gap: 1.25rem;
+    }
+
+    .page-leaderboard .player .table {
+        width: 100%;
+        table-layout: fixed;
+    }
+
+    .page-leaderboard .player .table tr td:not(:last-child) {
+        padding-right: 0.5rem;
+    }
+
+    .page-leaderboard .player .table .level {
+        overflow-wrap: anywhere;
+    }
+}
