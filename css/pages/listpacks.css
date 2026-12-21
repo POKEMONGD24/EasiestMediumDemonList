@@ -249,3 +249,27 @@ main.pack-list > .meta-container {
   background-color: #5d5d5d;
   padding: 7px;
 }
+
+main.pack-list > .list-container,
+main.pack-list > .level-container,
+main.pack-list > .meta-container {
+    background-color: var(--color-background-hover);
+    border: 1px solid var(--color-background-hover);
+    border-radius: 16px;
+    box-sizing: border-box;
+    min-height: 0;
+    overflow-x: hidden;
+}
+
+main.pack-list > .list-container {
+    margin-left: 12px;
+}
+
+main.pack-list > .level-container {
+    padding-inline: 2rem;
+}
+
+main.pack-list > .meta-container {
+    margin-right: 12px;
+    padding: 1rem;
+}
