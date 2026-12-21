@@ -82,7 +82,7 @@ filteredChangelog() {
         }
 
         if (current <= 4) {
-            return [1, 2, 3, 4, 5, 'ellipsis', total];
+            return [1, 2, 3, 4, 'ellipsis', total];
         }
 
         if (current >= total - 3) {
