@@ -105,7 +105,7 @@ main.page-home {
 }
 
 .change-date {
-    color: #ffffff;
+    color: var(--color-on-background);
     margin-right: 0.35rem;
 }
 
