@@ -101,14 +101,9 @@ export default {
                     </ul>
 
                     <h2>Records</h2>
-                    <p>
-                    <strong>{{ selectedPackLevels[selectedLevel][0].level.percentToQualify }}%</strong>
-                    or better to qualify
-                    </p>
 
                     <table class="records">
                         <tr v-for="record in selectedPackLevels[selectedLevel][0].level.records" class="record">
-                            <td class="percent"><p>{{ record.percent }}%</p></td>
                             <td class="user">
                             <a :href="record.link" target="_blank" class="type-label-lg">{{ record.user }}</a>
                             </td>
