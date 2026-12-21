@@ -354,8 +354,6 @@ jumpToPage() {
 
 </div>
 
-    </div>
-
 </section>
 
                 <section class="meta-container">
