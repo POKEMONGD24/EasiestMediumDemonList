@@ -80,25 +80,27 @@ body {
         box-sizing: border-box;
     }
 }
-.root > main.page-home {
-    display: flex;
-    flex-direction: column;
-}
+@media (max-width: 800px) {
+    .root > main.page-home {
+        display: flex;
+        flex-direction: column;
+    }
 
-.page-home .home-container {
-    display: contents;
-}
+    .page-home .home-container {
+        display: contents;
+    }
 
-.page-home .text-container {
-    order: 0;
-}
+    .page-home .text-container {
+        order: 0;
+    }
 
-.page-home .side-container {
-    order: 1;
-}
+    .page-home .side-container {
+        order: 1;
+    }
 
-.page-home .changelog-container {
-    order: 2;
+    .page-home .changelog-container {
+        order: 2;
+    }
 }
 /* ========================================
    LIST PAGE
