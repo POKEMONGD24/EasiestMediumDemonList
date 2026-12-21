@@ -175,6 +175,13 @@ jumpToPage() {
         this.pageJump = '';
     }
 },
+        async copyId(id) {
+    try {
+        await navigator.clipboard.writeText(String(id));
+    } catch (error) {
+        console.error('Failed to copy ID:', error);
+    }
+},
         goToPage(page) {
             this.currentPage = Math.max(
                 1,
@@ -335,9 +342,13 @@ jumpToPage() {
                 By {{ demon.creator }}
             </p>
 
-            <p class="weekly-id">
-                ID: {{ demon.id }}
-            </p>
+<p
+    class="weekly-id"
+    @click="copyId(demon.id)"
+    title="Click to copy ID"
+>
+    ID: {{ demon.id }}
+</p>
         </div>
     </details>
 
