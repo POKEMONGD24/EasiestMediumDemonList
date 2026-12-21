@@ -289,17 +289,32 @@ main.page-home {
     main.page-home {
         grid-template-columns: minmax(0, 1fr);
         padding: 1rem;
+        gap: 1rem;
+        overflow-x: hidden;
+    }
+
+    .home-container,
+    .side-container {
+        width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
     }
 
     .side-container {
-        display: grid;
-        grid-template-columns: repeat(
-            auto-fit,
-            minmax(240px, 1fr)
-        );
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
     }
 
     .changelog-container {
         min-height: auto;
+    }
+
+    .text-container,
+    .changelog-container,
+    .weekly-container,
+    .meta-container {
+        min-width: 0;
+        box-sizing: border-box;
     }
 }
