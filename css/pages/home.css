@@ -200,7 +200,14 @@ main.page-home {
     border: 0;
     inset: 0;
 }
+.weekly-id {
+    cursor: pointer;
+    user-select: none;
+}
 
+.weekly-id:hover {
+    text-decoration: underline;
+}
 /* Foldable weeklys */
 
 .weekly-demon {
