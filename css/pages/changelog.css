@@ -86,6 +86,7 @@
     font-family: Lexend Deca;
     font-size: 1rem;
     font-weight: 500;
+    color: var(--color-on-background);
     opacity: 1;
     flex: 0 0 auto;
 }
