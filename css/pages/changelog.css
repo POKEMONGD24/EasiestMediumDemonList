@@ -150,21 +150,49 @@
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 0.4rem;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
     margin-top: 1.3rem;
     padding-top: 1rem;
 }
 
 .changelog-page-button {
-    padding: 0.6rem 0.9rem;
-    border: 3px solid #ea05b1;
+    box-sizing: border-box;
+    min-width: 2.2rem;
+    padding: 0.4rem 0.6rem;
+    border: 2px solid #ea05b1;
     border-radius: 0.4rem;
     background: transparent;
     color: var(--color-on-background);
     font-family: 'Lexend Deca', sans-serif;
     font-weight: 800;
-    font-size: 1.5rem;
+    font-size: 1rem;
     cursor: pointer;
+}
+
+@media (max-width: 600px) {
+    .changelog-pagination {
+        gap: 0.3rem;
+    }
+
+    .changelog-pagination > button:first-child,
+    .changelog-pagination > button:last-child {
+        font-size: 0;
+        padding: 0.4rem 0.55rem;
+    }
+
+    .changelog-pagination > button:first-child::after {
+        content: "←";
+        font-size: 1rem;
+    }
+
+    .changelog-pagination > button:last-child::after {
+        content: "→";
+        font-size: 1rem;
+    }
 }
 
 .changelog-page-button:hover:not(:disabled) {
