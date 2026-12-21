@@ -1,42 +1,51 @@
 
 const rawChangelog = `
-18/12/2026 54l4d54ndw1ch was raised from D53 to D45, above Degenerate (2Lethargic) and below Aeon Flux
-18/12/2026 DEVIL GIRL was raised from #86 to #62, above That Foggy Roam and below Morphoss
+21/12/2026 uay was removed from #11 due to demotion and placed at D90, above CELESTIAL PINNACLE and below How To Bring Life , bringing Hyperstellar back to the list
+21/12/2026 Void of Time was removed from #37 due to demotion and placed at D57, above Get Get Get and below Under the Same Sky, bringing Aether Construct back to the list
+
+20/12/2026 128   reason         was removed from #22 due to demotion and placed at D52, above Nocturne (Vodyanitsa) and below Neozenith, bringing Warp Drive back to the list
+20/12/2026 On my mind was removed from #35 due to demotion and placed at D68, above Demon Park 2 and below Bizzare Autumn, bringing FortnitePixelDash17 back to the list
+20/12/2026 Get Get Get was removed from #32 due to demotion and placed at D56, above The Winter Ends and below Under the Same Sky, bringing Pokemon Showdown back to the list
+20/12/2026 How To Bring Life  was removed from #27 due to demotion and placed at D86, above CELESTIAL PINNACLE and below uve been funked, bringing Horror Nights back to the list
+20/12/2026 BROKEN LIMIT was removed from #96 due to demotion and placed at D25, above SACRILEGE and below Zone Out, bringing Sugar HIGH back to the list
+
 18/12/2026 lwyn was placed at #28, above TIME LEAPER and below How To Bring Life, pushing Sugar HIGH into Legacy
+18/12/2026 DEVIL GIRL was raised from #86 to #62, above That Foggy Roam and below Morphoss
+18/12/2026 54l4d54ndw1ch was raised from D53 to D45, above Degenerate (2Lethargic) and below Aeon Flux
 
+16/12/2026 128   reason         was placed at #22, above Apokalypsa and below digitaverse, pushing Horror Nights into Legacy
 16/12/2026 Get Get Get was placed at #31, above Dont question it and below Matrix, pushing Pokemon Showdown into Legacy
-16/12/2026 128 reason was placed at #22, above Apokalypsa and below digitaverse, pushing Horror Nights into Legacy
 
-13/12/2026 MKEITSTP153 was raised from Legacy to #125, above Turn To Page and below Theory of Jumping, pushing Aether Construct into Legacy
-13/12/2026 Banca Mediolanum was placed at #69, above nothing world and below Typhoon, pushing Warp Drive into Legacy
 13/12/2026 How To Bring Life was placed at #26, above TIME LEAPER and below outpost zimonja, pushing FortnitePixelDash17 into Legacy
+13/12/2026 Banca Mediolanum was placed at #69, above nothing world and below Typhoon, pushing Warp Drive into Legacy
+13/12/2026 MKEITSTP153 was raised from Legacy to #125, above Turn To Page and below Theory of Jumping, pushing Aether Construct into Legacy
 
-12/12/2026 Holodilnik was removed from #59 due to demotion and placed at D37, above Breakout and below ei vai loz, bringing Aether Construct back to the list
 12/12/2026 Shifter was raised from #38 to #36, above Void of Time and below EvW
+12/12/2026 Holodilnik was removed from #59 due to demotion and placed at D37, above Breakout and below ei vai loz, bringing Aether Construct back to the list
 
-9/12/2026 Hexagon Universe was placed at #86, above Generation Arcade and below Charivny Prigody, pushing Hyperstellar into Legacy
-9/12/2026 Electroman Heist was placed at #80, above PAST THE STARS and below Amnesty, pushing Aether Construct into Legacy
 9/12/2026 outpost zimonja was raised from #31 to #25, above TIME LEAPER and below The Negative
+9/12/2026 Electroman Heist was placed at #80, above PAST THE STARS and below Amnesty, pushing Aether Construct into Legacy
+9/12/2026 Hexagon Universe was placed at #86, above Generation Arcade and below Charivny Prigody, pushing Hyperstellar into Legacy
 
-6/12/2026 Golden Haze and The Red Room were swapped, with The Red Room above at D6
-6/12/2026 Deep Blue Sea (TimeRed) was lowered from D84 to D91, above Chakra and below Accord
-6/12/2026 Sugar HIGH was raised from Legacy to #143, above Horror Nights and below DEMON PARK, pushing MKEITSTP153 into Legacy
 6/12/2026 art garden was placed at #4, above Neverender and below Coaster of Doom, pushing Jang Wonyoung into Legacy
+6/12/2026 Sugar HIGH was raised from Legacy to #143, above Horror Nights and below DEMON PARK, pushing MKEITSTP153 into Legacy
+6/12/2026 Deep Blue Sea (TimeRed) was lowered from D84 to D91, above Chakra and below Accord
+6/12/2026 Golden Haze and The Red Room were swapped, with The Red Room above at D6
 
-5/12/2026 No Time To Die was removed from #205 due to demotion and placed at D5, above Golden Haze and below Jive
-5/12/2026 UNSPEAKABLE was raised from D29 to D27, above Macula ii and below TOUCH THE ORBS BUB
-5/12/2026 S 0veee42 was placed at #116, above Zig Zag and below DEATHCAMP, pushing ice on fire back into Legacy
-5/12/2026 goldie combustion was placed at #95, above cycle of everything and below Chasing Stars, pushing Clementine back into Legacy
 5/12/2026 HELIOS was placed at #75, above Thundering Pulse and below Minecraft Stories, pushing Fantasy Park into Legacy
+5/12/2026 goldie combustion was placed at #95, above cycle of everything and below Chasing Stars, pushing Clementine back into Legacy
+5/12/2026 S 0veee42 was placed at #116, above Zig Zag and below DEATHCAMP, pushing ice on fire back into Legacy
+5/12/2026 UNSPEAKABLE was raised from D29 to D27, above Macula ii and below TOUCH THE ORBS BUB
+5/12/2026 No Time To Die was removed from #205 due to demotion and placed at D5, above Golden Haze and below Jive
 
-3/12/2026 November gallery was removed from #65 due to demotion and placed at D30, above Spacetime Error and below Winterlude (SleyGD), bringing ice on fire back to the list
-3/12/2026 Bad habit was lowered from D98 to D103, above Aurora and below first day
 3/12/2026 Boxing Boxes was raised from #100 to #92, above VVVVV and below Me map
+3/12/2026 Bad habit was lowered from D98 to D103, above Aurora and below first day
+3/12/2026 November gallery was removed from #65 due to demotion and placed at D30, above Spacetime Error and below Winterlude (SleyGD), bringing ice on fire back to the list
 
-1/12/2026 Degenerate (2Lethargic) was lowered from D39 to D42, above Mystic Quest and below Aeon Flux
-1/12/2026 Dumal and Iodine were blacklisted from the list, bringing ice on fire back to the list
-1/12/2026 November gallery was placed at #65, above BEATWORLD and below THE DEMON RUSH, pushing ice on fire back into Legacy
 1/12/2026 Comi Maid was raised from #28 to #6, above Autopistas Extremas and below Noel Electra
+1/12/2026 November gallery was placed at #65, above BEATWORLD and below THE DEMON RUSH, pushing ice on fire back into Legacy
+1/12/2026 Dumal and Iodine were blacklisted from the list, bringing ice on fire back to the list
+1/12/2026 Degenerate (2Lethargic) was lowered from D39 to D42, above Mystic Quest and below Aeon Flux
 
 30/11/2026 Amnesty was raised from #81 to #78, above PAST THE STARS and below TrtureD HearT
 30/11/2026 Pokoj s Hodinami was lowered from #110 to #138, above ToE 2 v2 and below Hana
@@ -158,7 +167,7 @@ const rawChangelog = `
 
 30/09/2026 particle horizon was placed at #99, above Wawa REEL 2025 and below MAGISTRO, pushing nyoom into Legacy
 30/09/2026 oleki was placed at #142, above Hello Fitzgerald and below HIGH, pushing Overcome (Fgoll) into Legacy
-30/09/2026 Cybermoon (D) was lowered from D33 to D67, above Xuxa and below In Transmit
+30/09/2026 Cybermoon was lowered from D33 to D67, above Xuxa and below In Transmit
 
 29/09/2026 uay was placed at #10, above Starslam and below Take my hand, pushing Doctor killer into Legacy
 29/09/2026 Blur (yoroloro) was raised from #40 to #30, above EvW and below On my mind
@@ -342,11 +351,11 @@ const rawChangelog = `
 24/07/2026 nothing world was raised from #79 to #46, above ClownStep and below Club Beatz
 24/07/2026 cant let go copy was raised from #147 to #131, above Super Wubtendo and below Chasing Stars
 24/07/2026 Sugar HIGH was lowered from #123 to #135, above Blast The Bomb and below Higgs
-24/07/2026 Variance was removed due to demotion
-24/07/2026 Noel Electra was removed due to demotion
-24/07/2026 Demon Park 2 was removed due to demotion
-24/07/2026 NG factory  was removed due to demotion
 24/07/2026 Veritas Mentis was removed due to demotion
+24/07/2026 NG factory  was removed due to demotion
+24/07/2026 Demon Park 2 was removed due to demotion
+24/07/2026 Noel Electra was removed due to demotion
+24/07/2026 Variance was removed due to demotion
 
 20/07/2026 Realms (iNeQaH) was placed at #2, above CRANK THE SLUDGE and below Dreamquest, pushing Pilot into Legacy
 20/07/2026 Apokalypsa was raised from #22 to #18, above Matrix and below Demon Park 2
@@ -843,10 +852,10 @@ const rawChangelog = `
 24/07/2025 666 was lowered from #8 to #46, above MaffStep and below ice on fire
 24/07/2025 Shuriken was lowered from #1 to #12, above Will We Plummet and below Will Be Fine
 
-23/07/2025 this is the first changelog in new EMDL btw
 23/07/2025 Solaura was removed due to being deemed NLW
 23/07/2025 Neozenith was removed due to demotion
 23/07/2025 POSSESSIVE was removed due to demotion
+23/07/2025 this is the first changelog in new EMDL btw
 
 14/07/2025 this is the last changelog in old EMDL btw
 14/07/2025 Celestial Power was removed due to demotion
@@ -1080,11 +1089,11 @@ const rawChangelog = `
 21/11/2024 red dart was moved off the list due to being deemed NLW
 21/11/2024 till Doomsday was moved off the list due to being deemed NLW
 
-18/11/2024 Circus Dash was moved off the list due to being deemed NLW
-18/11/2024 SkyBase was placed at #16, above Clustery and below Megadisco
-18/11/2024 Minidisco was placed at #14, above Megadisco and below Shuriken
-18/11/2024 MAGISTRO was placed at #36, above Asadal and below Breakout
 18/11/2024 Neozenith was placed at #17, above Violettas and below Arcade Smash
+18/11/2024 MAGISTRO was placed at #36, above Asadal and below Breakout
+18/11/2024 Minidisco was placed at #14, above Megadisco and below Shuriken
+18/11/2024 SkyBase was placed at #16, above Clustery and below Megadisco
+18/11/2024 Circus Dash was moved off the list due to being deemed NLW
 
 17/11/2024 Sea Hunter was placed at #1 above Winterlude
 
