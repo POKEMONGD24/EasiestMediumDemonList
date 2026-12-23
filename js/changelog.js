@@ -1,5 +1,12 @@
 
 const rawChangelog = `
+23/12/2026 AntiTech Revolution was raised from #128 to #121, above End of the Play and below nguyen bang qua
+23/12/2026 goldie combustion was removed from #92 due to demotion and placed at D25, above BROKEN LIMIT and below Zone Out, bringing How We Win back to the list
+23/12/2026 Quartz Winds was removed from #41 due to demotion and placed at D46, above 54l4d54ndw1ch and below Aeon Flux, bringing ice on fire back to the list
+23/12/2026 art garden was removed from #4 due to demotion and placed at D121, above Realms and below Dreamquest, bringing Clementine back to the list
+23/12/2026 lwyn  was removed from #25 due to demotion and placed at D69, above Bizzare Autumn and below The AnomalY, bringing Fantasy Park back to the list
+23/12/2026 A Precious life was removed from #31 due to demotion and placed at D76, above In Transmit and below CONQUER, bringing Jang Wonyoung back to the list
+
 21/12/2026 uay was removed from #11 due to demotion and placed at D90, above CELESTIAL PINNACLE and below How To Bring Life , bringing Hyperstellar back to the list
 21/12/2026 Void of Time was removed from #37 due to demotion and placed at D57, above Get Get Get and below Under the Same Sky, bringing Aether Construct back to the list
 
