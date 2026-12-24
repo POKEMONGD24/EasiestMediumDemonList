@@ -1,10 +1,10 @@
 const scale = 3;
 
 export function score(rank, percent, minPercent) {
-    if (rank > 150 && rank <= 300) {
+    if (rank > 150 && rank <= 299) {
         return 5.0;
        }
-    if (rank > 300 && rank <= 433) {
+    if (rank > 299 && rank <= 433) {
         return 2.0;
        }
     if (percent < 100) {
