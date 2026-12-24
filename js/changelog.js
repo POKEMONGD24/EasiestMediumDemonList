@@ -1,5 +1,8 @@
 
 const rawChangelog = `
+24/12/2026 Shuriken was raised from D57 to D40, above Breakout and below Holodilnik
+24/12/2026 LEVOCARDIA was removed from #1 due to demotion and placed at D133, above Sea Hunter  and below One Violet Situation, making Calm Tropical Level top 1 again and bringing The Square back to the list
+
 23/12/2026 AntiTech Revolution was raised from #128 to #121, above End of the Play and below nguyen bang qua
 23/12/2026 goldie combustion was removed from #92 due to demotion and placed at D25, above BROKEN LIMIT and below Zone Out, bringing How We Win back to the list
 23/12/2026 Quartz Winds was removed from #41 due to demotion and placed at D46, above 54l4d54ndw1ch and below Aeon Flux, bringing ice on fire back to the list
