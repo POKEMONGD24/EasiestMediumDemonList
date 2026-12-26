@@ -1,5 +1,10 @@
 
 const rawChangelog = `
+25/12/2026 Banca Mediolanum was removed from #61 due to demotion and placed at D27, above SACRILEGE and below BROKEN LIMIT, bringing Overcome (EntiqueGD) to the list
+25/12/2026 Blur (yoroloro) was removed from #28 due to demotion and placed at D75, above SAFESPACES and below Demon Park 2, bringing System Diviso back to the list
+25/12/2026 A Minecraft Level was removed from #11 due to demotion and placed at D82, above Cybermoon and below Unfixed Malware, bringing PRSM back to the list
+25/12/2026 Happy Days was promoted to Hard Demon
+
 24/12/2026 Shuriken was raised from D57 to D40, above Breakout and below Holodilnik
 24/12/2026 LEVOCARDIA was removed from #1 due to demotion and placed at D133, above Sea Hunter  and below One Violet Situation, making Calm Tropical Level top 1 again and bringing The Square back to the list
 
