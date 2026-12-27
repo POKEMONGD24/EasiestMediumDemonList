@@ -1,6 +1,12 @@
 
 const rawChangelog = `
-25/12/2026 Banca Mediolanum was removed from #61 due to demotion and placed at D27, above SACRILEGE and below BROKEN LIMIT, bringing Overcome (EntiqueGD) to the list
+27/12/2026 CTPAX 3AMKOB was removed from #10 due to demotion and placed at D61, above Get Get Get and below Void of Time, bringing Alkaline Shift back to the list
+27/12/2026 Catalyst was removed from #14 due to demotion and placed at D97, above New Again and below Take my hand, bringing Lockout (Arcadiac) back to the list
+27/12/2026 Take my hand was removed from #8 due to demotion and placed at D96, above New Again and below Sponsor, bringing Syobon Action back to the list
+27/12/2026 Akineract was removed from #18 due to demotion and placed at D83, above In Transmit and below A Precious life, bringing PoEtRy back to the list
+27/12/2026 digitaverse was removed from #17 due to demotion and placed at D63, above Tirami II and below The Winter Ends, bringing Overcome (Fgoll) back to the list
+
+25/12/2026 Banca Mediolanum was removed from #61 due to demotion and placed at D27, above SACRILEGE and below BROKEN LIMIT, bringing Overcome (EntiqueGD) back to the list
 25/12/2026 Blur (yoroloro) was removed from #28 due to demotion and placed at D75, above SAFESPACES and below Demon Park 2, bringing System Diviso back to the list
 25/12/2026 A Minecraft Level was removed from #11 due to demotion and placed at D82, above Cybermoon and below Unfixed Malware, bringing PRSM back to the list
 25/12/2026 Happy Days was promoted to Hard Demon
