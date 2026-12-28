@@ -1,5 +1,10 @@
 
 const rawChangelog = `
+28/12/2026 demon II was lowered from #32 to #39, above Will We Plummet and below Barcode Valkyrie
+28/12/2026 sterrenpoes was raised from #49 to #47, above the nightmare road and below That Foggy Roam
+28/12/2026 nguyen bang qua was raised from #111 to #52, above BEATWORLD and below THE DEMON RUSH
+28/12/2026 DreamLights was raised from #77 to #66, above Electroman Heist and below Amnesty
+
 27/12/2026 CTPAX 3AMKOB was removed from #10 due to demotion and placed at D61, above Get Get Get and below Void of Time, bringing Alkaline Shift back to the list
 27/12/2026 Catalyst was removed from #14 due to demotion and placed at D97, above New Again and below Take my hand, bringing Lockout (Arcadiac) back to the list
 27/12/2026 Take my hand was removed from #8 due to demotion and placed at D96, above New Again and below Sponsor, bringing Syobon Action back to the list
