@@ -1,5 +1,9 @@
 
 const rawChangelog = `
+30/12/2026 Eyle Style was lowered from #19 to #21, above i have stolen and below Dont question it
+30/12/2026 Sushii was lowered from #76 to #80, above Boxing Boxes and below Me map
+30/12/2026 Akos was placed at #97, above Clutterfunk v2 (Snambs) and below Sweet Splash, pushing Alkaline Shift into Legacy
+
 28/12/2026 demon II was lowered from #32 to #39, above Will We Plummet and below Barcode Valkyrie
 28/12/2026 sterrenpoes was raised from #49 to #47, above the nightmare road and below That Foggy Roam
 28/12/2026 nguyen bang qua was raised from #111 to #52, above BEATWORLD and below THE DEMON RUSH
