@@ -277,3 +277,13 @@
         overflow-wrap: anywhere;
     }
 }
+
+
+/* Keep the leaderboard search visible while the player list scrolls */
+.page-leaderboard > .board-container > .list-search {
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    background-color: var(--color-background-hover);
+    padding-top: 0.5rem;
+}
