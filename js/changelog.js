@@ -1,5 +1,9 @@
 
 const rawChangelog = `
+31/12/2026 Sawdust was placed at #111, above BROKEN VIDEOCARD and below Turn To Page, pushing Lockout (Arcadiac) into Legacy
+31/12/2026 Theory of Jumping was lowered from #109 to #122, above Frostbite Meadow and below GRIT 
+31/12/2026 Hana was lowered from #127 to #132, above Pokemon Showdown and below Horror Nights
+
 30/12/2026 Eyle Style was lowered from #19 to #21, above i have stolen and below Dont question it
 30/12/2026 Sushii was lowered from #76 to #80, above Boxing Boxes and below Me map
 30/12/2026 Akos was placed at #97, above Clutterfunk v2 (Snambs) and below Sweet Splash, pushing Alkaline Shift into Legacy
