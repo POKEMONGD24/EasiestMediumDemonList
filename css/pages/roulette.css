@@ -129,3 +129,158 @@
         align-self: stretch;
     }
 }
+
+
+/* ========================================
+   ROULETTE MOBILE LAYOUT
+======================================== */
+@media screen and (max-width: 800px) {
+    main.page-roulette {
+        display: flex;
+        flex-direction: column;
+        flex: 1 1 0;
+        height: 0;
+        min-height: 0;
+        width: 100%;
+        overflow-x: hidden;
+        overflow-y: auto;
+        padding: 12px;
+        margin: 0;
+        box-sizing: border-box;
+        gap: 16px;
+    }
+
+    .page-roulette > .sidebar,
+    .page-roulette > .levels-container {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        flex: 0 0 auto;
+        margin: 0;
+        box-sizing: border-box;
+    }
+
+    .page-roulette > .sidebar {
+        padding: 16px;
+        gap: 16px;
+        align-items: flex-start;
+        background-color: var(--color-background-hover);
+        border: 1px solid var(--color-background-hover);
+        border-radius: 20px;
+    }
+
+    .page-roulette .sidebar .options {
+        width: 100%;
+        gap: 12px;
+    }
+
+    .page-roulette .sidebar .check {
+        gap: 10px;
+    }
+
+    .page-roulette .sidebar .save {
+        width: 100%;
+    }
+
+    .page-roulette .levels-container {
+        padding: 0;
+        overflow: visible;
+    }
+
+    .page-roulette .levels {
+        padding: 0;
+        gap: 16px;
+    }
+
+    .page-roulette .levels .level {
+        grid-template-columns: minmax(0, 38%) minmax(0, 1fr);
+        grid-auto-rows: auto;
+        width: 100%;
+        min-width: 0;
+        border-radius: 10px;
+    }
+
+    .page-roulette .levels .level .video {
+        display: block;
+        min-width: 0;
+        aspect-ratio: 1.25 / 1;
+        overflow: hidden;
+    }
+
+    .page-roulette .levels .level .video img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .page-roulette .levels .level .meta {
+        min-width: 0;
+        padding: 12px;
+        gap: 6px;
+        justify-content: center;
+        overflow-wrap: anywhere;
+    }
+
+    .page-roulette .levels .level .meta h2 {
+        font-size: clamp(1rem, 4.5vw, 1.35rem);
+        line-height: 1.2;
+        overflow-wrap: anywhere;
+    }
+
+    .page-roulette .levels .level .actions {
+        grid-column: 1 / -1;
+        width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+        padding: 12px;
+        gap: 10px;
+        align-items: stretch;
+    }
+
+    .page-roulette .levels .level .actions input[type="number"] {
+        min-width: 0;
+        width: 0;
+        padding: 0.7rem;
+        box-sizing: border-box;
+    }
+
+    .page-roulette .levels .level .actions .btn {
+        flex: 1 1 0;
+        min-width: 0;
+        white-space: nowrap;
+    }
+
+    .page-roulette .toasts-container {
+        grid-column: auto;
+        grid-row: auto;
+        width: 100%;
+        margin: 0;
+        padding: 0;
+        overflow: visible;
+    }
+
+    .page-roulette .toasts {
+        gap: 10px;
+    }
+}
+
+@media screen and (max-width: 400px) {
+    .page-roulette .levels .level {
+        grid-template-columns: minmax(0, 36%) minmax(0, 1fr);
+    }
+
+    .page-roulette .levels .level .meta {
+        padding: 10px;
+    }
+
+    .page-roulette .levels .level .actions {
+        gap: 7px;
+        padding: 10px;
+    }
+
+    .page-roulette .levels .level .actions .btn {
+        padding-inline: 0.65rem;
+        font-size: 0.85rem;
+    }
+}
