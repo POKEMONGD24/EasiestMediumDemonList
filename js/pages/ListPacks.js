@@ -114,6 +114,9 @@ export default {
                                 alt="Mobile"
                             />
                             </td>
+                            <td class="percent">
+                                <p>{{ record.percent }}%</p>
+                            </td>
                         </tr>
                         </table>
             </div>
