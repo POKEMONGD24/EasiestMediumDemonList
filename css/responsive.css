@@ -398,11 +398,12 @@ body {
 
     .root > header .nav .nav__actions {
         position: absolute;
-        top: 0.25rem;
+        top: 0.35rem;
         right: 0.55rem;
         display: flex;
         flex: 0 0 auto;
         align-items: center;
+        column-gap: 0.5rem;
     }
 
     .root > header .nav .nav__actions .nav__icon {
