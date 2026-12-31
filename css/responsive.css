@@ -368,9 +368,11 @@ body {
         width: auto;
         min-height: 2.7rem;
         justify-content: flex-start;
-        align-items: baseline;
+        align-items: center;
         gap: 0.5rem;
         margin-right: auto;
+        padding-top: 0.35rem;
+        box-sizing: border-box;
     }
 
     .root > header .nav {
@@ -413,10 +415,6 @@ body {
         height: 1.15rem;
     }
 
-    /* Keep only the theme toggle in the top-right corner on mobile. */
-    .root > header .nav .nav__actions a.nav__icon {
-        display: none;
-    }
 }
 
 /* HOMEPAGE CHANGELOG PANEL */
