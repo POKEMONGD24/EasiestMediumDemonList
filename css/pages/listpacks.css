@@ -114,7 +114,7 @@ main.pack-list > .meta-container {
 }
 
 .pack-list .list .level button {
-  background-color: var(--color-background);
+  background-color: var(--color-background-hover);
   color: var(--color-on-background);
   border: none;
   border-radius: 0.5rem;
@@ -133,8 +133,8 @@ main.pack-list > .meta-container {
 }
 
 .pack-list .list .level button:hover {
-  background-color: var(--color-background-hover);
-  color: var(--color-on-background-hover);
+  background-color: var(--color-background);
+  color: var(--color-on-background);
 }
 
 .pack-list .list .level.active button {
