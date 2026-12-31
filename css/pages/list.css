@@ -286,3 +286,36 @@ main.page-list {
 .stats p a:hover {
     color: #ea05b1;
 }
+
+
+/* Keep level details and record percentages inside the grey panel on mobile */
+@media screen and (max-width: 768px) {
+    .page-list > .level-container {
+        box-sizing: border-box;
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+
+    .page-list .level-container .level {
+        box-sizing: border-box;
+        width: 100%;
+        max-width: none;
+        padding-right: 0;
+        min-width: 0;
+    }
+
+    .page-list .level-container .level .records {
+        width: 100%;
+        max-width: 100%;
+        table-layout: fixed;
+    }
+
+    .page-list .level-container .level .records .user {
+        overflow-wrap: anywhere;
+    }
+
+    .page-list .level-container .level .records .percent {
+        white-space: nowrap;
+        text-align: right;
+    }
+}
