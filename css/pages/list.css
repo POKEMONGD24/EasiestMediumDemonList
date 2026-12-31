@@ -305,17 +305,30 @@ main.page-list {
     }
 
     .page-list .level-container .level .records {
+        display: table;
         width: 100%;
         max-width: 100%;
         table-layout: fixed;
+        box-sizing: border-box;
     }
 
     .page-list .level-container .level .records .user {
+        width: auto;
         overflow-wrap: anywhere;
     }
 
+    .page-list .level-container .level .records .mobile {
+        width: 2rem;
+    }
+
     .page-list .level-container .level .records .percent {
+        width: 3.5rem;
         white-space: nowrap;
         text-align: right;
+    }
+
+    .page-list .level-container .level .records td {
+        box-sizing: border-box;
+        min-width: 0;
     }
 }
