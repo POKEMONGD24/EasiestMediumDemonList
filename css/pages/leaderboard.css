@@ -283,7 +283,9 @@
 .page-leaderboard > .board-container > .list-search {
     position: sticky;
     top: 0;
-    z-index: 5;
-    background-color: var(--color-background-hover);
+    z-index: 50;
+    isolation: isolate;
+    background: var(--color-background-hover);
     padding-top: 0.5rem;
+    box-shadow: 0 8px 10px var(--color-background-hover);
 }
