@@ -195,3 +195,85 @@
         padding-block: 0.7rem;
     }
 }
+
+
+/* Mobile leaderboard: keep both panels within the viewport and separate table columns */
+@media (max-width: 800px) {
+    .page-leaderboard {
+        display: grid;
+        width: 100%;
+        max-width: none;
+        height: auto;
+        min-width: 0;
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-rows: auto auto auto;
+        gap: 12px;
+        padding: 12px;
+        box-sizing: border-box;
+    }
+
+    .page-leaderboard > .error-container {
+        grid-column: 1;
+        grid-row: 1;
+    }
+
+    .page-leaderboard > .board-container,
+    .page-leaderboard > .player-container {
+        grid-column: 1;
+        grid-row: auto;
+        width: 100%;
+        min-width: 0;
+        max-width: 100%;
+        margin: 0;
+        box-sizing: border-box;
+    }
+
+    .page-leaderboard > .board-container {
+        padding: 1rem;
+    }
+
+    .page-leaderboard > .player-container {
+        padding: 1rem;
+    }
+
+    .page-leaderboard .player {
+        width: 100%;
+        min-width: 0;
+        padding-right: 0;
+        gap: 1.25rem;
+    }
+
+    .page-leaderboard .player .table {
+        width: 100%;
+        max-width: 100%;
+        table-layout: fixed;
+    }
+
+    .page-leaderboard .player .table .rank {
+        width: 2.5rem;
+    }
+
+    .page-leaderboard .player .table .score {
+        width: 5.5rem;
+    }
+
+    .page-leaderboard .player .table tr td:not(:last-child) {
+        padding-right: 0.5rem;
+    }
+
+    .page-leaderboard .player .table .level {
+        width: auto;
+        min-width: 0;
+        overflow-wrap: anywhere;
+    }
+
+    .page-leaderboard .player .table .rank p,
+    .page-leaderboard .player .table .score p {
+        white-space: nowrap;
+    }
+
+    .page-leaderboard .player .table .level a {
+        display: block;
+        overflow-wrap: anywhere;
+    }
+}
