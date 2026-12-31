@@ -347,36 +347,41 @@ body {
     }
 }
 
-/* MOBILE HEADER: TWO ROWS */
+/* MOBILE HEADER: BRAND + THEME ON ROW ONE, FOUR TABS ON ROW TWO */
 @media (max-width: 800px) {
     .root > header {
+        position: relative;
         display: flex;
         flex: 0 0 auto;
         flex-wrap: wrap;
-        justify-content: center;
+        justify-content: flex-start;
         align-items: center;
         height: auto;
         min-height: 0;
-        padding: 0.4rem 0.5rem 0.25rem;
+        padding: 0.35rem 0.65rem 0;
         box-sizing: border-box;
-        row-gap: 0.25rem;
+        row-gap: 0;
     }
 
     .root > header .logo {
-        width: 100%;
-        justify-content: center;
+        order: 0;
+        width: auto;
+        min-height: 2.7rem;
+        justify-content: flex-start;
         align-items: baseline;
         gap: 0.5rem;
+        margin-right: auto;
     }
 
     .root > header .nav {
+        order: 1;
         display: flex;
         width: 100%;
         min-width: 0;
         flex: 0 0 100%;
         flex-wrap: nowrap;
-        align-items: center;
-        justify-content: center;
+        align-items: stretch;
+        justify-content: space-between;
         column-gap: 0.15rem;
     }
 
@@ -386,21 +391,31 @@ body {
         justify-content: center;
         white-space: nowrap;
         font-size: clamp(0.65rem, 2.8vw, 0.85rem);
-        padding: 0.45rem 0.15rem;
+        padding: 0.45rem 0.1rem;
     }
 
     .root > header .nav .nav__actions {
+        position: absolute;
+        top: 0.25rem;
+        right: 0.55rem;
+        display: flex;
         flex: 0 0 auto;
+        align-items: center;
     }
 
     .root > header .nav .nav__actions .nav__icon {
-        width: 2rem;
-        height: 2rem;
+        width: 2.1rem;
+        height: 2.1rem;
     }
 
     .root > header .nav .nav__actions .nav__icon img {
         width: 1.15rem;
         height: 1.15rem;
+    }
+
+    /* Keep only the theme toggle in the top-right corner on mobile. */
+    .root > header .nav .nav__actions a.nav__icon {
+        display: none;
     }
 }
 
