@@ -192,18 +192,21 @@
         gap: 16px;
     }
 
+    /* Compact horizontal level card */
     .page-roulette .levels .level {
-        grid-template-columns: minmax(0, 38%) minmax(0, 1fr);
-        grid-auto-rows: auto;
+        display: grid;
+        grid-template-columns: 40% minmax(0, 1fr);
+        grid-template-rows: auto auto;
         width: 100%;
         min-width: 0;
-        border-radius: 10px;
+        border-radius: 12px;
+        overflow: hidden;
     }
 
     .page-roulette .levels .level .video {
         display: block;
         min-width: 0;
-        aspect-ratio: 1.25 / 1;
+        aspect-ratio: 16 / 10;
         overflow: hidden;
     }
 
@@ -216,39 +219,52 @@
 
     .page-roulette .levels .level .meta {
         min-width: 0;
-        padding: 12px;
-        gap: 6px;
+        padding: 12px 14px;
+        gap: 5px;
         justify-content: center;
         overflow-wrap: anywhere;
     }
 
+    .page-roulette .levels .level .meta p,
     .page-roulette .levels .level .meta h2 {
-        font-size: clamp(1rem, 4.5vw, 1.35rem);
-        line-height: 1.2;
+        margin: 0;
+    }
+
+    .page-roulette .levels .level .meta h2 {
+        font-size: clamp(1rem, 4.5vw, 1.3rem);
+        line-height: 1.15;
         overflow-wrap: anywhere;
     }
 
     .page-roulette .levels .level .actions {
         grid-column: 1 / -1;
+        display: flex;
         width: 100%;
         min-width: 0;
         box-sizing: border-box;
-        padding: 12px;
+        margin: 0;
+        padding: 10px 12px;
         gap: 10px;
-        align-items: stretch;
+        align-items: center;
     }
 
-    .page-roulette .levels .level .actions input[type="number"] {
-        min-width: 0;
-        width: 0;
-        padding: 0.7rem;
-        box-sizing: border-box;
-    }
-
+    .page-roulette .levels .level .actions input[type="number"],
     .page-roulette .levels .level .actions .btn {
         flex: 1 1 0;
         min-width: 0;
+        width: 0;
+        height: 52px;
+        min-height: 52px;
+        box-sizing: border-box;
         white-space: nowrap;
+    }
+
+    .page-roulette .levels .level .actions input[type="number"] {
+        padding: 0 10px;
+    }
+
+    .page-roulette .levels .level .actions .btn {
+        padding: 0 10px;
     }
 
     .page-roulette .toasts-container {
@@ -267,7 +283,7 @@
 
 @media screen and (max-width: 400px) {
     .page-roulette .levels .level {
-        grid-template-columns: minmax(0, 36%) minmax(0, 1fr);
+        grid-template-columns: 38% minmax(0, 1fr);
     }
 
     .page-roulette .levels .level .meta {
@@ -276,11 +292,14 @@
 
     .page-roulette .levels .level .actions {
         gap: 7px;
-        padding: 10px;
+        padding: 9px;
     }
 
+    .page-roulette .levels .level .actions input[type="number"],
     .page-roulette .levels .level .actions .btn {
-        padding-inline: 0.65rem;
+        height: 48px;
+        min-height: 48px;
+        padding-inline: 7px;
         font-size: 0.85rem;
     }
 }
