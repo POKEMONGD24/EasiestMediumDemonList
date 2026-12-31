@@ -385,6 +385,7 @@ body {
         align-items: stretch;
         justify-content: space-between;
         column-gap: 0.15rem;
+        margin-top: 0.5rem;
     }
 
     .root > header .nav .nav__tab {
