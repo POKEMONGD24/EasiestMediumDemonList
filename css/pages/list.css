@@ -332,3 +332,13 @@ main.page-list {
         min-width: 0;
     }
 }
+
+
+/* Keep the level search visible while the list column scrolls */
+.page-list > .list-container > .list-search {
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    background-color: var(--color-background-hover);
+    padding-top: 0.5rem;
+}
