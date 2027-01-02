@@ -14,6 +14,7 @@
     "records": [
         {
             "user": "wassas1", 
+            "link": "RecordLink",
             "percent": 100,
             "hz": " - "
         },
