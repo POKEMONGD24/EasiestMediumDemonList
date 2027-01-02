@@ -1,5 +1,9 @@
 
 const rawChangelog = `
+2/1/2027 Ode to Sunset was raised from #26 to #17, above TIME LEAPER and below outpost zimonja
+2/1/2027 Remember was lowered from #60 to #67, above Electroman Heist and below DreamLights
+2/1/2027 KILN was raised from Legacy to #150, above Syobon Action and below PoEtRy, pushing Syobon Action into Legacy
+
 31/12/2026 Sawdust was placed at #111, above BROKEN VIDEOCARD and below Turn To Page, pushing Lockout (Arcadiac) into Legacy
 31/12/2026 Theory of Jumping was lowered from #109 to #122, above Frostbite Meadow and below GRIT 
 31/12/2026 Hana was lowered from #127 to #132, above Pokemon Showdown and below Horror Nights
