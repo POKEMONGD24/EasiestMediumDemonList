@@ -4,7 +4,7 @@
     "author": "CreatorMoldy",
     "creators": ["CreatorMoldy", "ronlix737", "waffybun", "ventiGD", "Kivixi", "clingingbog", "Kivvvi", "Bli", "Culuc", "TeamUprising"],
     "verifier": "CreatorMoldy",
-    "verification": "https://youtu.be/6CHI4jzLaJs?si=0sQ_4eCAlXR670Hp",
+    "verification": "https://youtu.be/6CHI4jzLaJs",
     "desc": "desc",
     "tier": "",
     "enjoyment": "",
@@ -74,6 +74,12 @@
         },
         {
             "user": "LifelessComputer",
+            "link": "RecordLink",
+            "percent": 100,
+            "hz": " - "
+        },
+        {
+            "user": "shiver",
             "link": "RecordLink",
             "percent": 100,
             "hz": " - "
